@@ -25,5 +25,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/artwork.js": {
+      "includeFiles": "private/artwork/**"
+    }
+  }
 }

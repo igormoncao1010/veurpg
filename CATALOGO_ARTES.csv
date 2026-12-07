@@ -1,0 +1,200 @@
+﻿id;category;key;title;context;brief;file;status;source
+ART-001;capitulos;1;A estrada para Santa Bruma;Capítulo 01;"Capa horizontal 16:9; sem título.";private/artwork/ART-001.webp;Pronta;a_cinematic_moody_highly_detailed_night_scene_in.png
+ART-002;capitulos;2;O quarto que não existe;Capítulo 02;"Capa horizontal 16:9; sem título.";private/artwork/ART-002.webp;Pronta;recovered_art/original_capitulo_02.png
+ART-003;capitulos;3;Os desaparecidos;Capítulo 03;"Capa horizontal 16:9; sem título.";private/artwork/ART-003.webp;Pronta;a_cinematic_ultra_detailed_gritty_photorealisti.png
+ART-004;capitulos;4;O hospital abandonado;Capítulo 04;"Capa horizontal 16:9; sem título.";private/artwork/ART-004.webp;Pronta;a_cinematic_highly_detailed_realistic_horror_sce.png
+ART-005;capitulos;5;A última missa;Capítulo 05;"Capa horizontal 16:9; sem título.";private/artwork/ART-005.webp;Pronta;a_cinematic_highly_detailed_photorealistic_horro.png
+ART-006;capitulos;6;A noite sem fim;Capítulo 06;"Capa horizontal 16:9; sem título.";private/artwork/ART-006.webp;Pronta;a_cinematic_cinematic_realistic_horror_scene_of_a.png
+ART-007;capitulos;7;O dia que se repete;Capítulo 07;"Capa horizontal 16:9; sem título.";private/artwork/ART-007.webp;Pronta;a_cinematic_highly_detailed_moody_photorealistic.png
+ART-008;capitulos;8;A descida;Capítulo 08;"Capa horizontal 16:9; sem título.";private/artwork/ART-008.webp;Pronta;a_cinematic_ultra_detailed_photorealistic_scene.png
+ART-009;capitulos;9;Do outro lado;Capítulo 09;"Capa horizontal 16:9; sem título.";private/artwork/ART-009.webp;Pronta;Lote anterior aprovado (WebP)
+ART-010;capitulos;10;O último sino;Capítulo 10;"Capa horizontal 16:9; sem título.";private/artwork/ART-010.webp;Pronta;a_cinematic_photorealistic_moody_horror_gothic_c.png
+ART-011;cenas;s1;I · A viagem;Capítulo 01 · Estrada — km 47;É sexta-feira. São 23h48. A chuva castiga o para-brisa. Faz quase quarenta minutos que os celulares perderam o sinal. O rádio está desligado, mas uma voz infantil começa a contar: dez… nove… oito…;private/artwork/ART-011.webp;Pronta;a_cinematic_cinematic_horror_scene_a_dark_rainy.png
+ART-012;cenas;s2;II · A mulher na estrada;Capítulo 01 · Curva do marco 47;Uma mulher descalça aparece no meio da pista. O motorista freia. Ela se aproxima da janela: “Vocês também esqueceram como voltar para casa?” Os faróis se apagam. Quando retornam, a mulher não está mais ali. À frente: BEM-VINDOS A SANTA BRUMA. Embaixo, alguém escreveu: NÃO DEIXEM QUE ELE APRENDA SEUS NOMES.;private/artwork/ART-012.webp;Pronta;Lote anterior aprovado (WebP)
+ART-013;cenas;s3;III · A chegada a Santa Bruma;Capítulo 01 · Praça do Sino / Hospedaria São Miguel;A praça tem um sino desenhado no calçamento. A igreja está fechada. A única luz vem de uma hospedaria. Uma senhora segura uma lamparina atrás do vidro e pergunta: “Vieram encontrar Artur? Entrem antes que a chuva pare.”;private/artwork/ART-013.webp;Pronta;Lote anterior aprovado (WebP)
+ART-014;cenas;s4;IV · A cidade que não dorme;Capítulo 01 · Praça / delegacia / posto rodoviário;As vitrines estão cobertas de poeira, mas os postes permanecem acesos. No mural da delegacia, uma folha de desaparecidos tem uma fotografia sem rosto. Um telefone toca atrás da porta aberta. Na linha, alguém sussurra: “Artur não chegou ao posto. Artur nunca existiu.”;private/artwork/ART-014.webp;Pronta;Lote anterior aprovado (WebP)
+ART-015;cenas;s5;V · A tentativa de fuga;Capítulo 01 · Estrada circular — marco 47;A estrada desce por quilômetros. A chuva diminui. Então surge a mesma placa, o mesmo marco e a mesma árvore quebrada. O relógio avança apenas um minuto. À margem, uma mochila encharcada está presa numa cerca.;private/artwork/ART-015.webp;Pronta;a_cinematic_moody_hyper_realistic_nighttime_scen.png
+ART-016;cenas;s6;VI · O primeiro desaparecimento;Capítulo 01 · Abrigo de manutenção / caminho da praça;Três batidas respondem às suas. Um homem de casaco molhado abre a porta. “Vocês receberam minha mensagem?” Ele mostra um crachá: ARTUR VALENÇA. Por um segundo, as letras desaparecem. Do rádio vem a voz dele, implorando por socorro do lado de fora. O homem à frente de vocês empalidece: “Não sou eu.”;private/artwork/ART-016.webp;Pronta;Lote anterior aprovado (WebP)
+ART-017;cenas;s7;VII · O sino das 3h17;Capítulo 01 · Hospedaria / Praça do Sino;O relógio da praça marca 03:17. O sino toca, embora a torre esteja trancada. A chuva para no ar por um instante. Na hospedaria, o corredor parece mais comprido do que antes. Onde havia uma parede, agora existe uma porta com o número 7. Do outro lado, alguém bate três vezes. Uma voz diz: “Seu quarto está pronto.”;private/artwork/ART-017.webp;Pronta;Lote anterior aprovado (WebP)
+ART-018;cenas;c2s1;I · O corredor alongado;Capítulo 02 · Hospedaria São Miguel;"O corredor tem sete portas, embora ontem tivesse seis. A última exibe uma placa de latão quente; atrás dela, alguém arrasta uma cadeira.";private/artwork/ART-018.webp;Pronta;a_cinematic_highly_detailed_realistic_horror_cor.png
+ART-019;cenas;c2s2;II · A enfermaria por trás da parede;Capítulo 02 · Quarto 7;O quarto é uma enfermaria. Lençóis úmidos cobrem camas vazias. Um relógio sem ponteiros faz um ruído de batimento cardíaco.;private/artwork/ART-019.webp;Pronta;Lote anterior aprovado (WebP)
+ART-020;cenas;c2s3;III · A saída escrita;Capítulo 02 · Quarto 7 / corredor;"A porta virou uma parede lisa. No papel, uma frase aparece lentamente: uma testemunha basta para lembrar; duas para voltar.";private/artwork/ART-020.webp;Pronta;a_cinematic_photorealistic_horror_themed_corrido.png
+ART-021;cenas;c2s4;IV · O nome de Davi;Capítulo 02 · Hospedaria São Miguel;Nair segura o desenho e chora em silêncio. O livro de hóspedes tem uma linha vazia que não estava ali. A chuva volta a cair.;private/artwork/ART-021.webp;Pronta;Lote anterior aprovado (WebP)
+ART-022;cenas;c3s1;I · O arquivo sem funcionários;Capítulo 03 · Arquivo municipal;As mesas estão postas para trabalhar, mas não há ninguém. Uma máquina de escrever imprime linhas em branco.;private/artwork/ART-022.webp;Pronta;a_cinematic_highly_detailed_photorealistic_digit.png
+ART-023;cenas;c3s2;II · O cartório vazio;Capítulo 03 · Cartório;A fila tem senhas no chão, mas nenhuma pessoa. Um homem atrás de uma grade escreve o próprio nome repetidamente.;private/artwork/ART-023.webp;Pronta;Lote anterior aprovado (WebP)
+ART-024;cenas;c3s3;III · A casa sem retratos;Capítulo 03 · Casa dos Moura;Há molduras vazias na parede. Uma fotografia emoldurada ainda mostra uma cadeira, e só a cadeira.;private/artwork/ART-024.webp;Pronta;Lote anterior aprovado (WebP)
+ART-025;cenas;c3s4;IV · A fila dos ausentes;Capítulo 03 · Praça do Sino;Na praça há pessoas paradas, olhando placas com nomes que se apagam. Uma mulher pede que alguém confirme que ela existe.;private/artwork/ART-025.webp;Pronta;a_cinematic_moody_highly_detailed_photorealistic.png
+ART-026;cenas;c4s1;I · A recepção lacrada;Capítulo 04 · Hospital Santa Bruma;A placa de emergência pisca sem energia. Uma cadeira de rodas atravessa a recepção vazia e para diante de um fichário.;private/artwork/ART-026.webp;Pronta;a_cinematic_hyper_realistic_moody_horror_scene_o.png
+ART-027;cenas;c4s2;II · O médico que não pisca;Capítulo 04 · Ala B;Uma médica de jaleco surge com uma prancheta. Ela sorri por tempo demais e não pisca. Pergunta se vocês vieram visitar Joaquim.;private/artwork/ART-027.webp;Pronta;a_cinematic_hyper_realistic_horror_scene_of_an_ab.png
+ART-028;cenas;c4s3;III · A sala de ressonância;Capítulo 04 · Laboratório subterrâneo;Uma máquina antiga tem um anel de bronze e três marcadores. Uma fita de papel sai da impressora, embora esteja desligada.;private/artwork/ART-028.webp;Pronta;Lote anterior aprovado (WebP)
+ART-029;cenas;c4s4;IV · O vigia e o túnel;Capítulo 04 · Depósito / saída de serviço;Samuel tem a lanterna apontada para uma parede. Atrás de caixas, um mapa mostra um túnel que termina na igreja.;private/artwork/ART-029.webp;Pronta;Lote anterior aprovado (WebP)
+ART-030;cenas;c5s1;I · O sino sem corda;Capítulo 05 · Igreja de Santa Bruma;A nave está iluminada por velas. O sino toca sem corda. Bancos vazios rangem como se uma congregação se levantasse.;private/artwork/ART-030.webp;Pronta;Lote anterior aprovado (WebP)
+ART-031;cenas;c5s2;II · A partitura rasgada;Capítulo 05 · Sacristia;Uma partitura está dividida em três folhas. No verso há anotações de Célia. Lúcia segura a última folha contra o peito.;private/artwork/ART-031.webp;Pronta;a_dramatic_cinematic_highly_detailed_photorealis.png
+ART-032;cenas;c5s3;III · O coro dos nomes;Capítulo 05 · Nave da igreja;Uma voz coletiva lê nomes de pessoas desaparecidas. Cada vez que alguém responde, outra vela se acende.;private/artwork/ART-032.webp;Pronta;Lote anterior aprovado (WebP)
+ART-033;cenas;c5s4;IV · A luz que não volta;Capítulo 05 · Pátio da igreja;Ao sair, vocês esperam a luz do meio-dia. O céu continua negro. O relógio da torre recua até 03:17.;private/artwork/ART-033.webp;Pronta;Lote anterior aprovado (WebP)
+ART-034;cenas;c6s1;I · A rua sem amanhecer;Capítulo 06 · Rua da estação;O poste mais próximo ilumina uma poça. Todos os outros estão apagados. A mesma bicicleta passa duas vezes, sem ciclista.;private/artwork/ART-034.webp;Pronta;Lote anterior aprovado (WebP)
+ART-035;cenas;c6s2;II · O gerador silencioso;Capítulo 06 · Estação elétrica;O gerador está frio, mas o painel indica funcionamento. Um homem com uniforme de operador bate na porta interna.;private/artwork/ART-035.webp;Pronta;Lote anterior aprovado (WebP)
+ART-036;cenas;c6s3;III · O abrigo sob ataque;Capítulo 06 · Abrigo municipal;As pessoas se agrupam ao redor de uma lâmpada. No teto, sombras apontam em direções que não correspondem aos corpos.;private/artwork/ART-036.webp;Pronta;Lote anterior aprovado (WebP)
+ART-037;cenas;c6s4;IV · O sinal da escola;Capítulo 06 · Pátio da escola;No pátio, o sinal escolar toca. O som retorna antes de terminar. O relógio marca 14:20 e, um segundo depois, 14:08.;private/artwork/ART-037.webp;Pronta;Lote anterior aprovado (WebP)
+ART-038;cenas;c7s1;I · A aula impossível;Capítulo 07 · Escola / sala 3;A sala tem um quadro com a frase: hoje é o mesmo dia. O giz cai, se parte e volta à mão invisível que o soltou.;private/artwork/ART-038.webp;Pronta;Lote anterior aprovado (WebP)
+ART-039;cenas;c7s2;II · O homem da fotografia;Capítulo 07 · Corredor da escola;Um homem atravessa o corredor. A fotografia de 1987 mostra a mesma figura, na mesma posição.;private/artwork/ART-039.webp;Pronta;Lote anterior aprovado (WebP)
+ART-040;cenas;c7s3;III · O relógio-mestre;Capítulo 07 · Sala de manutenção escolar;Engrenagens giram sem tocar umas nas outras. O mostrador tem duas marcas: 03:17 e um espaço vazio.;private/artwork/ART-040.webp;Pronta;relógio_quebrado_na_sala_abandonada.png
+ART-041;cenas;c7s4;IV · O minuto seguinte;Capítulo 07 · Saída da escola / poço;Pela primeira vez o sinal não se repete. Uma placa antes invisível mostra: ventilação da mina, acesso restrito.;private/artwork/ART-041.webp;Pronta;escola_abandonada_e_ventilação_da_mina.png
+ART-042;cenas;c8s1;I · O poço de ventilação;Capítulo 08 · Poço da mina;A escada desce além do alcance da luz. A cada degrau, a chuva acima parece mais distante do que deveria.;private/artwork/ART-042.webp;Pronta;abismo_da_ventilação_enferrujada.png
+ART-043;cenas;c8s2;II · A equipe de 1987;Capítulo 08 · Galeria de trabalho;Capacetes estão alinhados sobre uma bancada. Um deles tem uma etiqueta com o nome Joaquim. Uma folha marca 47 presentes e nenhum ausente.;private/artwork/ART-043.webp;Pronta;lista_de_presença_na_mina_abandonada.png
+ART-044;cenas;c8s3;III · A segunda metade;Capítulo 08 · Câmara de bronze;Uma estrutura negra envolve um anel quebrado. Um fragmento de bronze flutua onde deveria haver uma dobradiça.;private/artwork/ART-044.webp;Pronta;relíquia_arcana_no_templo_submerso.png
+ART-045;cenas;c8s4;IV · O limiar;Capítulo 08 · Porta da galeria;A porta não mostra uma sala. Mostra Santa Bruma vista de um lugar onde o céu está abaixo das ruas.;private/artwork/ART-045.webp;Pronta;portal_para_a_cidade_invertida.png
+ART-046;cenas;c9s1;I · A cidade invertida;Capítulo 09 · Santa Bruma / reflexo;As casas pendem sobre um céu sem estrelas. O sino está na praça, mas o som chega antes do movimento.;private/artwork/ART-046.webp;Pronta;cidade_colonial_invertida_na_névoa.png
+ART-047;cenas;c9s2;II · O arquivo dos nomes;Capítulo 09 · Arquivo invertido;Prateleiras infinitas guardam livros com capas sem título. Um deles se abre na página que Nair deixou vazia.;private/artwork/ART-047.webp;Pronta;arquivo_infinito_do_livro_redigido.png
+ART-048;cenas;c9s3;III · O coração da interface;Capítulo 09 · Núcleo do Abismo;O núcleo parece uma porta feita de letras. Cada vez que alguém se lembra de um nome, uma linha se ilumina.;private/artwork/ART-048.webp;Pronta;portal_cósmico_de_nomes_luminosos.png
+ART-049;cenas;c9s4;IV · A última passagem;Capítulo 09 · Limiar / retorno à mina;O relógio avança para 03:16. A passagem de volta parece estreita, mas a luz da lanterna continua do outro lado.;private/artwork/ART-049.webp;Pronta;relógio_03_16_no_abismo_da_mina.png
+ART-050;cenas;c10s1;I · A praça das testemunhas;Capítulo 10 · Praça do Sino;Os moradores seguram papéis com nomes. A torre está iluminada por dentro. O sino começa a vibrar.;private/artwork/ART-050.webp;Pronta;nomes_na_névoa_da_praça_sombria.png
+ART-051;cenas;c10s2;II · A torre e a oferta;Capítulo 10 · Torre do sino;O sino tem uma fenda do tamanho das duas peças. O Observador fala sem voz: posso devolver tudo, se vocês deixarem a porta aberta.;private/artwork/ART-051.webp;Pronta;sino_rachado_sobre_altar_ritual.png
+ART-052;cenas;c10s3;III · A última nota;Capítulo 10 · Torre / praça;Grave. Agudo. Grave. O sino espera a última nota. Do outro lado, milhares de vozes pedem que alguém responda.;private/artwork/ART-052.webp;Pronta;o_toque_sobrenatural_em_santa_bruma.png
+ART-053;cenas;c10s4;IV · O que ficou;Capítulo 10 · Estrada / epílogo;A estrada se estende diante de vocês. Pela primeira vez, a placa parece apontar para fora da cidade. Ou talvez a noite não tenha acabado.;private/artwork/ART-053.webp;Pronta;saída_de_santa_bruma_ao_amanhecer.png
+ART-054;npcs;npc-nair;Nair Rocha;Dona da hospedaria · Hospedaria São Miguel;Retrato vertical 3:4. Cautelosa, oferece abrigo.;private/artwork/ART-054.webp;Pronta;a_cinematic_realistic_moody_portrait_scene_in_a.png
+ART-055;npcs;npc-artur;Artur Valença;Arquivista municipal · Abrigo de manutenção;Retrato vertical 3:4. Pode ser salvo, abandonado ou apagado.;private/artwork/ART-055.webp;Pronta;a_cinematic_hyper_realistic_portrait_scene_in_a_d.png
+ART-056;npcs;npc-helena;Helena Duarte;Eco de moradora desaparecida · Curva do marco 47;Retrato vertical 3:4. Não pode ser capturada.;private/artwork/ART-056.webp;Pronta;a_moody_cinematic_hyper_realistic_portrait_scene.png
+ART-057;npcs;npc-elias;Elias Moura;Delegado · Fora da cidade;Retrato vertical 3:4. Registros ficaram na delegacia.;private/artwork/ART-057.webp;Pronta;a_cinematic_moody_realistic_portrait_scene_a_cl.png
+ART-058;npcs;npc-rosa;Rosa Mendes;Arquivista substituta · Arquivo municipal;Retrato vertical 3:4. Pode preservar registros e virar testemunha.;private/artwork/ART-058.webp;Pronta;a_moody_cinematic_portrait_scene_in_a_dim_dusty_a.png
+ART-059;npcs;npc-samuel;Samuel Andrade;Vigia · Hospital Santa Bruma;Retrato vertical 3:4. Pode ser resgatado ou permanecer no depósito.;private/artwork/ART-059.webp;Pronta;a_cinematic_gritty_scene_in_a_dim_moody_hospital.png
+ART-060;npcs;npc-bento;Padre Bento;Guardião dos registros · Igreja;Retrato vertical 3:4. Teme perder a cidade.;private/artwork/ART-060.webp;Pronta;sacerdote_às_velas_da_capela_antiga.png
+ART-061;npcs;npc-lucia;Irmã Lúcia;Testemunha · Sacristia;Retrato vertical 3:4. Pode auxiliar a evacuação.;private/artwork/ART-061.webp;Pronta;irmã_lúcia_na_sacristia_sombria.png
+ART-062;npcs;npc-augusto;Augusto Farias;Operador · Estação elétrica;Retrato vertical 3:4. Pode guardar testemunhas no abrigo.;private/artwork/ART-062.webp;Pronta;vigilância_na_usina_abandonada.png
+ART-063;npcs;npc-davi;Davi Rocha;Morador apagado · Quarto 7;Retrato vertical 3:4. Não deve voltar fisicamente sem decisão narrativa.;private/artwork/ART-063.webp;Pronta;retrato_de_davi_na_chuva_e_névoa.png
+ART-064;criaturas;0;O Imitador;Bestiário;Pessoa aparentemente normal com olhar fixo, sem piscar.;private/artwork/ART-064.webp;Pendente;
+ART-065;criaturas;1;O Homem do Corredor;Bestiário;Figura alta e impossível, ao fim de um corredor.;private/artwork/ART-065.webp;Pendente;
+ART-066;criaturas;2;A Voz;Bestiário;Presença incorpórea sugerida por rádio e distorção sonora.;private/artwork/ART-066.webp;Pendente;
+ART-067;criaturas;3;O Esquecido;Bestiário;Silhueta humana borrada como se faltasse na memória.;private/artwork/ART-067.webp;Pendente;
+ART-068;criaturas;4;O Peregrino;Bestiário;Pessoa de aparência invariável em fotografias de épocas diferentes.;private/artwork/ART-068.webp;Pendente;
+ART-069;evidencias;c1;Frequência impossível;Capítulo 01 · Estrada — km 47;"O rádio desligado registra 03:17. Pista essencial; o visor revela mesmo se falharem.";private/artwork/ART-069.webp;Pendente;
+ART-070;evidencias;c2;Advertência na placa;Capítulo 01 · Curva do marco 47;Não respondam a chamados que peçam seus nomes. A escrita é de Artur.;private/artwork/ART-070.webp;Pendente;
+ART-071;evidencias;c3;Registro de 1987;Capítulo 01 · Praça do Sino / Hospedaria São Miguel;Fotografia com 47 nomes e 03:17. Nair pode descrever a foto se não a recolherem.;private/artwork/ART-071.webp;Pendente;
+ART-072;evidencias;c4;A gravação de emergência;Capítulo 01 · Praça / delegacia / posto rodoviário;“03:17. Quarenta e sete na galeria. Se ouvirem a própria voz, não respondam.”;private/artwork/ART-072.webp;Pendente;
+ART-073;evidencias;c5;Última ronda;Capítulo 01 · Praça / delegacia / posto rodoviário;Artur foi visto no marco 47. Há uma anotação de ronda no posto ou no mural.;private/artwork/ART-073.webp;Pendente;
+ART-074;evidencias;c6;Estrada em laço;Capítulo 01 · Estrada circular — marco 47;"O marco 47 se repete independentemente da direção; a saída comum está bloqueada.";private/artwork/ART-074.webp;Pendente;
+ART-075;evidencias;c7;Nomes escritos resistem;Capítulo 01 · Abrigo de manutenção / caminho da praça;O nome escrito permanece quando uma memória ou crachá desaparece.;private/artwork/ART-075.webp;Pendente;
+ART-076;evidencias;c8;O segundo chamado;Capítulo 01 · Abrigo de manutenção / caminho da praça;"A Voz pede o nome; não responder e manter registros ajuda a proteger o grupo.";private/artwork/ART-076.webp;Pendente;
+ART-077;evidencias;c9;O quarto 7;Capítulo 01 · Hospedaria / Praça do Sino;"Uma porta impossível aparece às 03:17; é o gancho indispensável para o capítulo 2.";private/artwork/ART-077.webp;Pendente;
+ART-078;evidencias;c2s1-p1;Planta impossível;Capítulo 02 · Hospedaria São Miguel;"A planta original tem seis quartos; o sétimo nasce às 03:17.";private/artwork/ART-078.webp;Pendente;
+ART-079;evidencias;c2s2-p1;Selo do arquivo;Capítulo 02 · Quarto 7;O desenho mostra o selo de Artur e a lista de 47 nomes.;private/artwork/ART-079.webp;Pendente;
+ART-080;evidencias;c2s3-p1;Duas testemunhas;Capítulo 02 · Quarto 7 / corredor;Uma memória escrita e corroborada impede a falsa saída da Voz.;private/artwork/ART-080.webp;Pendente;
+ART-081;evidencias;c2s4-p1;Caixa 47;Capítulo 02 · Hospedaria São Miguel;Os registros originais do acidente estão no arquivo municipal.;private/artwork/ART-081.webp;Pendente;
+ART-082;evidencias;c3s1-p1;Lista de presença;Capítulo 03 · Arquivo municipal;"Joaquim Moura é o único sobrevivente registrado; destino: hospital.";private/artwork/ART-082.webp;Pendente;
+ART-083;evidencias;c3s2-p1;Prontuário 47-B;Capítulo 03 · Cartório;O hospital registrou a transferência de Joaquim em 1987.;private/artwork/ART-083.webp;Pendente;
+ART-084;evidencias;c3s3-p1;Depoimento;Capítulo 03 · Casa dos Moura;Célia manteve um registro independente e a igreja recebeu uma cópia.;private/artwork/ART-084.webp;Pendente;
+ART-085;evidencias;c3s4-p1;Destino hospitalar;Capítulo 03 · Praça do Sino;O registro 47-B abre a investigação do hospital desativado.;private/artwork/ART-085.webp;Pendente;
+ART-086;evidencias;c4s1-p1;Ala B;Capítulo 04 · Hospital Santa Bruma;Célia transferiu Joaquim para observação no laboratório.;private/artwork/ART-086.webp;Pendente;
+ART-087;evidencias;c4s2-p1;A cópia falha;Capítulo 04 · Ala B;O Imitador reproduz aparência, mas não a verificação escrita.;private/artwork/ART-087.webp;Pendente;
+ART-088;evidencias;c4s3-p1;Três condições;Capítulo 04 · Laboratório subterrâneo;A sacristia conserva a sequência de frequência.;private/artwork/ART-088.webp;Pendente;
+ART-089;evidencias;c4s4-p1;Ligação subterrânea;Capítulo 04 · Depósito / saída de serviço;A sacristia possui acesso aos registros da mina.;private/artwork/ART-089.webp;Pendente;
+ART-090;evidencias;c5s1-p1;Três marcas;Capítulo 05 · Igreja de Santa Bruma;O sino tem a mesma assinatura do anel hospitalar.;private/artwork/ART-090.webp;Pendente;
+ART-091;evidencias;c5s2-p1;Frequência inversa;Capítulo 05 · Sacristia;A ordem final é grave-agudo-grave-silêncio.;private/artwork/ART-091.webp;Pendente;
+ART-092;evidencias;c5s3-p1;Coro mecânico;Capítulo 05 · Nave da igreja;A Voz depende da transmissão do sino para ampliar seu alcance.;private/artwork/ART-092.webp;Pendente;
+ART-093;evidencias;c5s4-p1;Noite permanente;Capítulo 05 · Pátio da igreja;A estação é a única fonte de energia estável.;private/artwork/ART-093.webp;Pendente;
+ART-094;evidencias;c6s1-p1;Sombra e testemunhas;Capítulo 06 · Rua da estação;Manter observação alternada retarda o Homem do Corredor.;private/artwork/ART-094.webp;Pendente;
+ART-095;evidencias;c6s2-p1;Doze minutos;Capítulo 06 · Estação elétrica;O ciclo é registrado por um relógio na escola municipal.;private/artwork/ART-095.webp;Pendente;
+ART-096;evidencias;c6s3-p1;Testemunhas reunidas;Capítulo 06 · Abrigo municipal;Os nomes registrados poderão sustentar a âncora final.;private/artwork/ART-096.webp;Pendente;
+ART-097;evidencias;c6s4-p1;Relógio-mestre;Capítulo 06 · Pátio da escola;A primeira repetição começa na sala de aula 3.;private/artwork/ART-097.webp;Pendente;
+ART-098;evidencias;c7s1-p1;Intervalo fixo;Capítulo 07 · Escola / sala 3;O relógio controla a duração local, não o tempo do mundo.;private/artwork/ART-098.webp;Pendente;
+ART-099;evidencias;c7s2-p1;Peregrino;Capítulo 07 · Corredor da escola;A imagem repete o instante da ruptura de 1987.;private/artwork/ART-099.webp;Pendente;
+ART-100;evidencias;c7s3-p1;Silêncio registrado;Capítulo 07 · Sala de manutenção escolar;A repetição pode ser rompida por frequência e testemunhas.;private/artwork/ART-100.webp;Pendente;
+ART-101;evidencias;c7s4-p1;Acesso de ventilação;Capítulo 07 · Saída da escola / poço;A mina antiga está acessível sem abrir o portão lacrado.;private/artwork/ART-101.webp;Pendente;
+ART-102;evidencias;c8s1-p1;Rota de retorno;Capítulo 08 · Poço da mina;A galeria de ventilação permanece fora da ressonância direta.;private/artwork/ART-102.webp;Pendente;
+ART-103;evidencias;c8s2-p1;O erro da mineradora;Capítulo 08 · Galeria de trabalho;Retirar bronze e transmitir nomes abriu a ressonância.;private/artwork/ART-103.webp;Pendente;
+ART-104;evidencias;c8s3-p1;Bronze original;Capítulo 08 · Câmara de bronze;A peça deve ser reunida à primeira metade no núcleo.;private/artwork/ART-104.webp;Pendente;
+ART-105;evidencias;c8s4-p1;A cidade invertida;Capítulo 08 · Porta da galeria;O Abismo copia lugares e nomes, não é um mundo seguro.;private/artwork/ART-105.webp;Pendente;
+ART-106;evidencias;c9s1-p1;Cópia da cidade;Capítulo 09 · Santa Bruma / reflexo;A praça é um ponto de ressonância, não uma saída comum.;private/artwork/ART-106.webp;Pendente;
+ART-107;evidencias;c9s2-p1;Memórias preservadas;Capítulo 09 · Arquivo invertido;As vítimas podem ser lembradas se o índice sobreviver ao fechamento.;private/artwork/ART-107.webp;Pendente;
+ART-108;evidencias;c9s3-p1;Mecanismo completo;Capítulo 09 · Núcleo do Abismo;Bronze, testemunhas e grave-agudo-grave-silêncio fecham a ressonância.;private/artwork/ART-108.webp;Pendente;
+ART-109;evidencias;c9s4-p1;Janela final;Capítulo 09 · Limiar / retorno à mina;Às 03:17 o sino pode ser invertido com a equipe reunida.;private/artwork/ART-109.webp;Pendente;
+ART-110;evidencias;c10s1-p1;Âncora coletiva;Capítulo 10 · Praça do Sino;Duas testemunhas confirmam fatos e nomes por escrito.;private/artwork/ART-110.webp;Pendente;
+ART-111;evidencias;c10s2-p1;Bronze reunido;Capítulo 10 · Torre do sino;O sinal pode ser invertido enquanto a âncora está estável.;private/artwork/ART-111.webp;Pendente;
+ART-112;evidencias;c10s3-p1;A última nota;Capítulo 10 · Torre / praça;O silêncio interrompe a transmissão de nomes.;private/artwork/ART-112.webp;Pendente;
+ART-113;evidencias;c10s4-p1;O que sobreviveu;Capítulo 10 · Estrada / epílogo;O destino de Santa Bruma depende do fechamento e das testemunhas.;private/artwork/ART-113.webp;Pendente;
+ART-114;itens;lanterna;Lanterna;Catálogo de inventário;"Ilumina áreas escuras; uma carga dura uma cena de uso intenso.";private/artwork/ART-114.webp;Pendente;
+ART-115;itens;pilhas;Conjunto de pilhas;Catálogo de inventário;Recarrega uma lanterna ou rádio compatível.;private/artwork/ART-115.webp;Pendente;
+ART-116;itens;canivete;Canivete;Catálogo de inventário;"Ferramenta; como arma improvisada, 1D4.";private/artwork/ART-116.webp;Pendente;
+ART-117;itens;celular;Celular;Catálogo de inventário;Câmera e anotações funcionam mesmo sem sinal.;private/artwork/ART-117.webp;Pendente;
+ART-118;itens;agua;Garrafa de água;Catálogo de inventário;Uma porção de água.;private/artwork/ART-118.webp;Pendente;
+ART-119;itens;curativo;Curativo;Catálogo de inventário;Consumível: recupera 1D4 de vida.;private/artwork/ART-119.webp;Pendente;
+ART-120;itens;kit;Kit de primeiros socorros;Catálogo de inventário;Consumível: recupera 1D8 de vida.;private/artwork/ART-120.webp;Pendente;
+ART-121;itens;caderno;Caderno;Catálogo de inventário;Registra nomes, horários e pistas.;private/artwork/ART-121.webp;Pendente;
+ART-122;itens;radio;Rádio portátil;Catálogo de inventário;"Capta transmissões e interferências; não garante contato externo.";private/artwork/ART-122.webp;Pendente;
+ART-123;itens;pe;Pé de cabra;Catálogo de inventário;"Abre obstáculos; dano 1D8.";private/artwork/ART-123.webp;Pendente;
+ART-124;itens;mapa;Mapa rodoviário de 1986;Catálogo de inventário;Mostra a antiga ligação entre estrada e mina.;private/artwork/ART-124.webp;Pendente;
+ART-125;itens;chave;Chave da hospedaria;Catálogo de inventário;"Abre o portão lateral e o quarto 2; não abre o quarto impossível.";private/artwork/ART-125.webp;Pendente;
+ART-126;itens;foto;Fotografia da equipe de 1987;Catálogo de inventário;No verso: 47 nomes e a anotação 03:17.;private/artwork/ART-126.webp;Pendente;
+ART-127;itens;fita;Fita cassete de 1987;Catálogo de inventário;"Gravação de emergência da mina; precisa de aparelho para ouvir.";private/artwork/ART-127.webp;Pendente;
+ART-128;itens;gravador;Gravador de fita;Catálogo de inventário;Reproduz a fita cassete.;private/artwork/ART-128.webp;Pendente;
+ART-129;itens;livro;Livro de hóspedes;Catálogo de inventário;"Registro de nomes; manter protegido. Original pode ser deixado com Nair.";private/artwork/ART-129.webp;Pendente;
+ART-130;itens;sino;Fragmento de bronze;Catálogo de inventário;Artefato amaldiçoado: +3% exposição ao primeiro contato direto de cada personagem nesta cena.;private/artwork/ART-130.webp;Pendente;
+ART-131;itens;bilhete;Bilhete de Artur;Catálogo de inventário;Contém a frase: não respondam ao segundo chamado.;private/artwork/ART-131.webp;Pendente;
+ART-132;itens;corda;Corda de 10 m;Catálogo de inventário;Útil para auxílio em travessias e resgates.;private/artwork/ART-132.webp;Pendente;
+ART-133;itens;gasolina;Galão de combustível;Catálogo de inventário;Uma reserva para o veículo.;private/artwork/ART-133.webp;Pendente;
+ART-134;itens;fusivel;Fusível reserva;Catálogo de inventário;Pode restaurar a iluminação da hospedaria.;private/artwork/ART-134.webp;Pendente;
+ART-135;itens;faca;Faca;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-135.webp;Pendente;
+ART-136;itens;taco;Taco de madeira;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-136.webp;Pendente;
+ART-137;itens;machado;Machado;Catálogo de inventário;Arma branca: 1D10.;private/artwork/ART-137.webp;Pendente;
+ART-138;itens;revolver;Revólver;Catálogo de inventário;Arma de fogo: 1D8. Munição controlada manualmente.;private/artwork/ART-138.webp;Pendente;
+ART-139;itens;pistola;Pistola;Catálogo de inventário;Arma de fogo: 1D8.;private/artwork/ART-139.webp;Pendente;
+ART-140;itens;espingarda;Espingarda;Catálogo de inventário;Arma de fogo: 2D6.;private/artwork/ART-140.webp;Pendente;
+ART-141;itens;fuzil;Fuzil;Catálogo de inventário;Arma de fogo: 1D12.;private/artwork/ART-141.webp;Pendente;
+ART-142;itens;municao;Munição (conjunto);Catálogo de inventário;Anotar calibre e quantidade nas notas.;private/artwork/ART-142.webp;Pendente;
+ART-143;itens;comida;Ração / alimento;Catálogo de inventário;Uma porção de alimento.;private/artwork/ART-143.webp;Pendente;
+ART-144;itens;espelho;Espelho de bolso;Catálogo de inventário;"Mostra reflexos anômalos; não é proteção garantida.";private/artwork/ART-144.webp;Pendente;
+ART-145;itens;documento;Documento pessoal;Catálogo de inventário;"Comprova identidade; pode se tornar âncora narrativa.";private/artwork/ART-145.webp;Pendente;
+ART-146;itens;sal;Saco de sal;Catálogo de inventário;"Material comum; não repele entidades por si só.";private/artwork/ART-146.webp;Pendente;
+ART-147;itens;isqueiro;Isqueiro;Catálogo de inventário;Pequena fonte de luz.;private/artwork/ART-147.webp;Pendente;
+ART-148;itens;relogio;Relógio de pulso;Catálogo de inventário;Pode servir de referência temporal, embora sujeito a anomalias.;private/artwork/ART-148.webp;Pendente;
+ART-149;itens;chave7;Chave de latão 7;Catálogo de inventário;Abre a fechadura do quarto 7 enquanto a porta existe.;private/artwork/ART-149.webp;Pendente;
+ART-150;itens;desenho_davi;Desenho de Davi;Catálogo de inventário;Sete portas e o selo do arquivo municipal.;private/artwork/ART-150.webp;Pendente;
+ART-151;itens;carvao;Carvão de escrita;Catálogo de inventário;Permite registrar nomes em superfícies.;private/artwork/ART-151.webp;Pendente;
+ART-152;itens;recibo_arquivo;Recibo municipal;Catálogo de inventário;Endereço do arquivo e número da caixa 47.;private/artwork/ART-152.webp;Pendente;
+ART-153;itens;lista47;Lista de presença de 1987;Catálogo de inventário;"Quarenta e sete entradas; a última tem anotação hospitalar.";private/artwork/ART-153.webp;Pendente;
+ART-154;itens;certidao;Certidão de Joaquim;Catálogo de inventário;Identifica parentesco de Elias e prontuário 47-B.;private/artwork/ART-154.webp;Pendente;
+ART-155;itens;fita_joaquim;Depoimento de Joaquim;Catálogo de inventário;Relato gravado sobre a galeria e a médica Célia.;private/artwork/ART-155.webp;Pendente;
+ART-156;itens;pulseira;Pulseira de internação 47-B;Catálogo de inventário;Identifica a entrada do arquivo clínico.;private/artwork/ART-156.webp;Pendente;
+ART-157;itens;prontuario;Prontuário 47-B;Catálogo de inventário;Encaminhamento para ala B e assinatura de Célia.;private/artwork/ART-157.webp;Pendente;
+ART-158;itens;cartao_lab;Cartão da ala B;Catálogo de inventário;Abre o laboratório e o depósito.;private/artwork/ART-158.webp;Pendente;
+ART-159;itens;protocolo;Protocolo de Célia;Catálogo de inventário;Bronze, testemunhas e frequência invertida.;private/artwork/ART-159.webp;Pendente;
+ART-160;itens;mapa_tunel;Mapa de serviço;Catálogo de inventário;Liga hospital, igreja e galeria de ventilação.;private/artwork/ART-160.webp;Pendente;
+ART-161;itens;selo_bronze;Selo do sino;Catálogo de inventário;Molde das marcas do bronze original.;private/artwork/ART-161.webp;Pendente;
+ART-162;itens;partitura;Partitura de inversão;Catálogo de inventário;"Grave, agudo, grave e silêncio; código fictício.";private/artwork/ART-162.webp;Pendente;
+ART-163;itens;transmissor;Transmissor de ressonância;Catálogo de inventário;Peça fictícia que permite estudar a frequência do sino.;private/artwork/ART-163.webp;Pendente;
+ART-164;itens;mapa_estacao;Mapa da estação elétrica;Catálogo de inventário;Marca gerador, sirene e abrigo municipal.;private/artwork/ART-164.webp;Pendente;
+ART-165;itens;lanterna_reserva;Lanterna de manivela;Catálogo de inventário;Fonte de luz com recarga manual.;private/artwork/ART-165.webp;Pendente;
+ART-166;itens;diario_augusto;Diário de turnos;Catálogo de inventário;A cada doze minutos uma parte da cidade se repete.;private/artwork/ART-166.webp;Pendente;
+ART-167;itens;lista_abrigo;Lista de testemunhas;Catálogo de inventário;Registro dos moradores que o grupo efetivamente protegeu.;private/artwork/ART-167.webp;Pendente;
+ART-168;itens;giz;Caixa de giz;Catálogo de inventário;Marca posições e tentativas durante o ciclo.;private/artwork/ART-168.webp;Pendente;
+ART-169;itens;foto_escola;Fotografia escolar de 1987;Catálogo de inventário;Mostra o Peregrino perto do relógio.;private/artwork/ART-169.webp;Pendente;
+ART-170;itens;ponteiro;Ponteiro de bronze;Catálogo de inventário;Peça do relógio-mestre, marcada 03:17.;private/artwork/ART-170.webp;Pendente;
+ART-171;itens;registro_ciclo;Registro do ciclo interrompido;Catálogo de inventário;Duas assinaturas e a marca posterior a 03:17.;private/artwork/ART-171.webp;Pendente;
+ART-172;itens;capacete;Capacete de mineração;Catálogo de inventário;"Proteção narrativa contra pequenos detritos; mestre pode dar vantagem pertinente.";private/artwork/ART-172.webp;Pendente;
+ART-173;itens;corda_mina;Cabo de resgate;Catálogo de inventário;Cabo de apoio à travessia e retorno.;private/artwork/ART-173.webp;Pendente;
+ART-174;itens;ordem_mina;Ordem de serviço de 1987;Catálogo de inventário;Comprova a retirada do bronze e o uso dos registros.;private/artwork/ART-174.webp;Pendente;
+ART-175;itens;bronze2;Segunda metade do bronze;Catálogo de inventário;Peça original necessária à inversão da ressonância.;private/artwork/ART-175.webp;Pendente;
+ART-176;itens;marcador_limiar;Marcador de retorno;Catálogo de inventário;Indica a rota ancorada de volta à galeria.;private/artwork/ART-176.webp;Pendente;
+ART-177;itens;mapa_reflexo;Croqui da cidade invertida;Catálogo de inventário;Registra a rota ao núcleo e à saída.;private/artwork/ART-177.webp;Pendente;
+ART-178;itens;arquivo_nomes;Índice dos desaparecidos;Catálogo de inventário;Memórias registradas, não garantia de retorno físico.;private/artwork/ART-178.webp;Pendente;
+ART-179;itens;inscricao;Transcrição do núcleo;Catálogo de inventário;Confirma o fechamento e a pausa final.;private/artwork/ART-179.webp;Pendente;
+ART-180;itens;lacres;Envelope lacrado;Catálogo de inventário;Protege uma cópia do índice durante o retorno.;private/artwork/ART-180.webp;Pendente;
+ART-181;itens;copia_final;Cópia de segurança dos nomes;Catálogo de inventário;Lista preparada para as testemunhas externas.;private/artwork/ART-181.webp;Pendente;
+ART-182;itens;anel_reunido;Anel de bronze reunido;Catálogo de inventário;"Instrumento de fechamento; não concede poderes extras.";private/artwork/ART-182.webp;Pendente;
+ART-183;itens;registro_fechamento;Registro do fechamento;Catálogo de inventário;Hora, testemunhas e resultado real da inversão.;private/artwork/ART-183.webp;Pendente;
+ART-184;itens;diario_final;Diário dos sobreviventes;Catálogo de inventário;Memória escrita da campanha, seus fatos e escolhas.;private/artwork/ART-184.webp;Pendente;
+ART-185;mapas;street;Cidade e estradas;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-185.webp;Pendente;
+ART-186;mapas;room;Hospedaria / quarto;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-186.webp;Pendente;
+ART-187;mapas;hospital;Hospital;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-187.webp;Pendente;
+ART-188;mapas;church;Igreja;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-188.webp;Pendente;
+ART-189;mapas;mine;Mina;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-189.webp;Pendente;
+ART-190;mapas;void;Abismo;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-190.webp;Pendente;
+ART-191;finais;survivors;Sobreviventes;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-191.webp;Pendente;
+ART-192;finais;memory;Memória preservada;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-192.webp;Pendente;
+ART-193;finais;sacrifice;Sacrifício;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-193.webp;Pendente;
+ART-194;finais;corruption;Corrupção;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-194.webp;Pendente;
+ART-195;finais;failure;Fracasso;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-195.webp;Pendente;
+ART-196;finais;secret;Os que lembram;Epílogo;Ilustração horizontal, sem título.;private/artwork/ART-196.webp;Pendente;
+ART-197;identidade;logo;Logotipo oficial;Identidade visual;Arte institucional.;private/artwork/ART-197.webp;Pendente;
+ART-198;identidade;cover;Capa geral de VÉU;Identidade visual;Arte institucional.;private/artwork/ART-198.webp;Pendente;
+ART-199;identidade;splash;Tela de abertura;Identidade visual;Arte institucional.;private/artwork/ART-199.webp;Pendente;
