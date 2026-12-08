@@ -12,3 +12,6 @@
 
 /* V6 — mesas e convites no cartão */
 .workspace-box{padding:12px;border:1px solid var(--line);border-radius:8px;margin:10px 0;background:var(--panel2);gap:6px}.workspace-box select{width:100%;min-width:0}.workspace-box .row{flex-wrap:wrap;gap:5px}.workspace-box button{font-size:12px;padding:6px 8px}.invite-panel{border-top:1px solid var(--line);padding-top:10px;gap:7px}.invite-panel .row{flex-wrap:wrap}.profile-switch{margin-top:12px}.profile-switch select{width:100%}
+
+/* V7 */
+.use-item{margin-top:8px;min-height:38px;width:100%;white-space:normal}.inv-tile>div{min-width:0}.inv-tile .use-item:disabled{opacity:.55;cursor:wait}#v7Volume{width:100%;accent-color:var(--red)}
