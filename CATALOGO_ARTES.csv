@@ -62,11 +62,11 @@ ART-060;npcs;npc-bento;Padre Bento;Guardião dos registros · Igreja;Retrato ver
 ART-061;npcs;npc-lucia;Irmã Lúcia;Testemunha · Sacristia;Retrato vertical 3:4. Pode auxiliar a evacuação.;private/artwork/ART-061.webp;Pronta;irmã_lúcia_na_sacristia_sombria.png
 ART-062;npcs;npc-augusto;Augusto Farias;Operador · Estação elétrica;Retrato vertical 3:4. Pode guardar testemunhas no abrigo.;private/artwork/ART-062.webp;Pronta;vigilância_na_usina_abandonada.png
 ART-063;npcs;npc-davi;Davi Rocha;Morador apagado · Quarto 7;Retrato vertical 3:4. Não deve voltar fisicamente sem decisão narrativa.;private/artwork/ART-063.webp;Pronta;retrato_de_davi_na_chuva_e_névoa.png
-ART-064;criaturas;0;O Imitador;Bestiário;Pessoa aparentemente normal com olhar fixo, sem piscar.;private/artwork/ART-064.webp;Pendente;
-ART-065;criaturas;1;O Homem do Corredor;Bestiário;Figura alta e impossível, ao fim de um corredor.;private/artwork/ART-065.webp;Pendente;
-ART-066;criaturas;2;A Voz;Bestiário;Presença incorpórea sugerida por rádio e distorção sonora.;private/artwork/ART-066.webp;Pendente;
-ART-067;criaturas;3;O Esquecido;Bestiário;Silhueta humana borrada como se faltasse na memória.;private/artwork/ART-067.webp;Pendente;
-ART-068;criaturas;4;O Peregrino;Bestiário;Pessoa de aparência invariável em fotografias de épocas diferentes.;private/artwork/ART-068.webp;Pendente;
+ART-064;criaturas;0;O Imitador;Bestiário;Pessoa aparentemente normal com olhar fixo, sem piscar.;private/artwork/ART-064.webp;Pronta;"Retrato genérico do Imitador (V8; não específico de Célia)"
+ART-065;criaturas;1;O Homem do Corredor;Bestiário;Figura alta e impossível, ao fim de um corredor.;private/artwork/ART-065.webp;Provisória;Recorte de ART-018
+ART-066;criaturas;2;A Voz;Bestiário;Presença incorpórea sugerida por rádio e distorção sonora.;private/artwork/ART-066.webp;Provisória;Composição ART-011 + ART-122
+ART-067;criaturas;3;O Esquecido;Bestiário;Silhueta humana borrada como se faltasse na memória.;private/artwork/ART-067.webp;Provisória;Recorte de ART-024
+ART-068;criaturas;4;O Peregrino;Bestiário;Pessoa de aparência invariável em fotografias de épocas diferentes.;private/artwork/ART-068.webp;Provisória;Recorte de ART-039
 ART-069;evidencias;c1;Frequência impossível;Capítulo 01 · Estrada — km 47;"O rádio desligado registra 03:17. Pista essencial; o visor revela mesmo se falharem.";private/artwork/ART-069.webp;Pendente;
 ART-070;evidencias;c2;Advertência na placa;Capítulo 01 · Curva do marco 47;Não respondam a chamados que peçam seus nomes. A escrita é de Artur.;private/artwork/ART-070.webp;Pendente;
 ART-071;evidencias;c3;Registro de 1987;Capítulo 01 · Praça do Sino / Hospedaria São Miguel;Fotografia com 47 nomes e 03:17. Nair pode descrever a foto se não a recolherem.;private/artwork/ART-071.webp;Pendente;
@@ -112,77 +112,77 @@ ART-110;evidencias;c10s1-p1;Âncora coletiva;Capítulo 10 · Praça do Sino;Duas
 ART-111;evidencias;c10s2-p1;Bronze reunido;Capítulo 10 · Torre do sino;O sinal pode ser invertido enquanto a âncora está estável.;private/artwork/ART-111.webp;Pendente;
 ART-112;evidencias;c10s3-p1;A última nota;Capítulo 10 · Torre / praça;O silêncio interrompe a transmissão de nomes.;private/artwork/ART-112.webp;Pendente;
 ART-113;evidencias;c10s4-p1;O que sobreviveu;Capítulo 10 · Estrada / epílogo;O destino de Santa Bruma depende do fechamento e das testemunhas.;private/artwork/ART-113.webp;Pendente;
-ART-114;itens;lanterna;Lanterna;Catálogo de inventário;"Ilumina áreas escuras; uma carga dura uma cena de uso intenso.";private/artwork/ART-114.webp;Pendente;
-ART-115;itens;pilhas;Conjunto de pilhas;Catálogo de inventário;Recarrega uma lanterna ou rádio compatível.;private/artwork/ART-115.webp;Pendente;
-ART-116;itens;canivete;Canivete;Catálogo de inventário;"Ferramenta; como arma improvisada, 1D4.";private/artwork/ART-116.webp;Pendente;
-ART-117;itens;celular;Celular;Catálogo de inventário;Câmera e anotações funcionam mesmo sem sinal.;private/artwork/ART-117.webp;Pendente;
-ART-118;itens;agua;Garrafa de água;Catálogo de inventário;Uma porção de água.;private/artwork/ART-118.webp;Pendente;
-ART-119;itens;curativo;Curativo;Catálogo de inventário;Consumível: recupera 1D4 de vida.;private/artwork/ART-119.webp;Pendente;
-ART-120;itens;kit;Kit de primeiros socorros;Catálogo de inventário;Consumível: recupera 1D8 de vida.;private/artwork/ART-120.webp;Pendente;
-ART-121;itens;caderno;Caderno;Catálogo de inventário;Registra nomes, horários e pistas.;private/artwork/ART-121.webp;Pendente;
-ART-122;itens;radio;Rádio portátil;Catálogo de inventário;"Capta transmissões e interferências; não garante contato externo.";private/artwork/ART-122.webp;Pendente;
-ART-123;itens;pe;Pé de cabra;Catálogo de inventário;"Abre obstáculos; dano 1D8.";private/artwork/ART-123.webp;Pendente;
-ART-124;itens;mapa;Mapa rodoviário de 1986;Catálogo de inventário;Mostra a antiga ligação entre estrada e mina.;private/artwork/ART-124.webp;Pendente;
-ART-125;itens;chave;Chave da hospedaria;Catálogo de inventário;"Abre o portão lateral e o quarto 2; não abre o quarto impossível.";private/artwork/ART-125.webp;Pendente;
-ART-126;itens;foto;Fotografia da equipe de 1987;Catálogo de inventário;No verso: 47 nomes e a anotação 03:17.;private/artwork/ART-126.webp;Pendente;
-ART-127;itens;fita;Fita cassete de 1987;Catálogo de inventário;"Gravação de emergência da mina; precisa de aparelho para ouvir.";private/artwork/ART-127.webp;Pendente;
-ART-128;itens;gravador;Gravador de fita;Catálogo de inventário;Reproduz a fita cassete.;private/artwork/ART-128.webp;Pendente;
-ART-129;itens;livro;Livro de hóspedes;Catálogo de inventário;"Registro de nomes; manter protegido. Original pode ser deixado com Nair.";private/artwork/ART-129.webp;Pendente;
-ART-130;itens;sino;Fragmento de bronze;Catálogo de inventário;Artefato amaldiçoado: +3% exposição ao primeiro contato direto de cada personagem nesta cena.;private/artwork/ART-130.webp;Pendente;
-ART-131;itens;bilhete;Bilhete de Artur;Catálogo de inventário;Contém a frase: não respondam ao segundo chamado.;private/artwork/ART-131.webp;Pendente;
-ART-132;itens;corda;Corda de 10 m;Catálogo de inventário;Útil para auxílio em travessias e resgates.;private/artwork/ART-132.webp;Pendente;
-ART-133;itens;gasolina;Galão de combustível;Catálogo de inventário;Uma reserva para o veículo.;private/artwork/ART-133.webp;Pendente;
-ART-134;itens;fusivel;Fusível reserva;Catálogo de inventário;Pode restaurar a iluminação da hospedaria.;private/artwork/ART-134.webp;Pendente;
-ART-135;itens;faca;Faca;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-135.webp;Pendente;
-ART-136;itens;taco;Taco de madeira;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-136.webp;Pendente;
-ART-137;itens;machado;Machado;Catálogo de inventário;Arma branca: 1D10.;private/artwork/ART-137.webp;Pendente;
-ART-138;itens;revolver;Revólver;Catálogo de inventário;Arma de fogo: 1D8. Munição controlada manualmente.;private/artwork/ART-138.webp;Pendente;
-ART-139;itens;pistola;Pistola;Catálogo de inventário;Arma de fogo: 1D8.;private/artwork/ART-139.webp;Pendente;
-ART-140;itens;espingarda;Espingarda;Catálogo de inventário;Arma de fogo: 2D6.;private/artwork/ART-140.webp;Pendente;
-ART-141;itens;fuzil;Fuzil;Catálogo de inventário;Arma de fogo: 1D12.;private/artwork/ART-141.webp;Pendente;
-ART-142;itens;municao;Munição (conjunto);Catálogo de inventário;Anotar calibre e quantidade nas notas.;private/artwork/ART-142.webp;Pendente;
-ART-143;itens;comida;Ração / alimento;Catálogo de inventário;Uma porção de alimento.;private/artwork/ART-143.webp;Pendente;
-ART-144;itens;espelho;Espelho de bolso;Catálogo de inventário;"Mostra reflexos anômalos; não é proteção garantida.";private/artwork/ART-144.webp;Pendente;
-ART-145;itens;documento;Documento pessoal;Catálogo de inventário;"Comprova identidade; pode se tornar âncora narrativa.";private/artwork/ART-145.webp;Pendente;
-ART-146;itens;sal;Saco de sal;Catálogo de inventário;"Material comum; não repele entidades por si só.";private/artwork/ART-146.webp;Pendente;
-ART-147;itens;isqueiro;Isqueiro;Catálogo de inventário;Pequena fonte de luz.;private/artwork/ART-147.webp;Pendente;
-ART-148;itens;relogio;Relógio de pulso;Catálogo de inventário;Pode servir de referência temporal, embora sujeito a anomalias.;private/artwork/ART-148.webp;Pendente;
-ART-149;itens;chave7;Chave de latão 7;Catálogo de inventário;Abre a fechadura do quarto 7 enquanto a porta existe.;private/artwork/ART-149.webp;Pendente;
-ART-150;itens;desenho_davi;Desenho de Davi;Catálogo de inventário;Sete portas e o selo do arquivo municipal.;private/artwork/ART-150.webp;Pendente;
-ART-151;itens;carvao;Carvão de escrita;Catálogo de inventário;Permite registrar nomes em superfícies.;private/artwork/ART-151.webp;Pendente;
-ART-152;itens;recibo_arquivo;Recibo municipal;Catálogo de inventário;Endereço do arquivo e número da caixa 47.;private/artwork/ART-152.webp;Pendente;
-ART-153;itens;lista47;Lista de presença de 1987;Catálogo de inventário;"Quarenta e sete entradas; a última tem anotação hospitalar.";private/artwork/ART-153.webp;Pendente;
-ART-154;itens;certidao;Certidão de Joaquim;Catálogo de inventário;Identifica parentesco de Elias e prontuário 47-B.;private/artwork/ART-154.webp;Pendente;
-ART-155;itens;fita_joaquim;Depoimento de Joaquim;Catálogo de inventário;Relato gravado sobre a galeria e a médica Célia.;private/artwork/ART-155.webp;Pendente;
-ART-156;itens;pulseira;Pulseira de internação 47-B;Catálogo de inventário;Identifica a entrada do arquivo clínico.;private/artwork/ART-156.webp;Pendente;
-ART-157;itens;prontuario;Prontuário 47-B;Catálogo de inventário;Encaminhamento para ala B e assinatura de Célia.;private/artwork/ART-157.webp;Pendente;
-ART-158;itens;cartao_lab;Cartão da ala B;Catálogo de inventário;Abre o laboratório e o depósito.;private/artwork/ART-158.webp;Pendente;
-ART-159;itens;protocolo;Protocolo de Célia;Catálogo de inventário;Bronze, testemunhas e frequência invertida.;private/artwork/ART-159.webp;Pendente;
-ART-160;itens;mapa_tunel;Mapa de serviço;Catálogo de inventário;Liga hospital, igreja e galeria de ventilação.;private/artwork/ART-160.webp;Pendente;
-ART-161;itens;selo_bronze;Selo do sino;Catálogo de inventário;Molde das marcas do bronze original.;private/artwork/ART-161.webp;Pendente;
-ART-162;itens;partitura;Partitura de inversão;Catálogo de inventário;"Grave, agudo, grave e silêncio; código fictício.";private/artwork/ART-162.webp;Pendente;
-ART-163;itens;transmissor;Transmissor de ressonância;Catálogo de inventário;Peça fictícia que permite estudar a frequência do sino.;private/artwork/ART-163.webp;Pendente;
-ART-164;itens;mapa_estacao;Mapa da estação elétrica;Catálogo de inventário;Marca gerador, sirene e abrigo municipal.;private/artwork/ART-164.webp;Pendente;
-ART-165;itens;lanterna_reserva;Lanterna de manivela;Catálogo de inventário;Fonte de luz com recarga manual.;private/artwork/ART-165.webp;Pendente;
-ART-166;itens;diario_augusto;Diário de turnos;Catálogo de inventário;A cada doze minutos uma parte da cidade se repete.;private/artwork/ART-166.webp;Pendente;
-ART-167;itens;lista_abrigo;Lista de testemunhas;Catálogo de inventário;Registro dos moradores que o grupo efetivamente protegeu.;private/artwork/ART-167.webp;Pendente;
-ART-168;itens;giz;Caixa de giz;Catálogo de inventário;Marca posições e tentativas durante o ciclo.;private/artwork/ART-168.webp;Pendente;
-ART-169;itens;foto_escola;Fotografia escolar de 1987;Catálogo de inventário;Mostra o Peregrino perto do relógio.;private/artwork/ART-169.webp;Pendente;
-ART-170;itens;ponteiro;Ponteiro de bronze;Catálogo de inventário;Peça do relógio-mestre, marcada 03:17.;private/artwork/ART-170.webp;Pendente;
-ART-171;itens;registro_ciclo;Registro do ciclo interrompido;Catálogo de inventário;Duas assinaturas e a marca posterior a 03:17.;private/artwork/ART-171.webp;Pendente;
-ART-172;itens;capacete;Capacete de mineração;Catálogo de inventário;"Proteção narrativa contra pequenos detritos; mestre pode dar vantagem pertinente.";private/artwork/ART-172.webp;Pendente;
-ART-173;itens;corda_mina;Cabo de resgate;Catálogo de inventário;Cabo de apoio à travessia e retorno.;private/artwork/ART-173.webp;Pendente;
-ART-174;itens;ordem_mina;Ordem de serviço de 1987;Catálogo de inventário;Comprova a retirada do bronze e o uso dos registros.;private/artwork/ART-174.webp;Pendente;
-ART-175;itens;bronze2;Segunda metade do bronze;Catálogo de inventário;Peça original necessária à inversão da ressonância.;private/artwork/ART-175.webp;Pendente;
-ART-176;itens;marcador_limiar;Marcador de retorno;Catálogo de inventário;Indica a rota ancorada de volta à galeria.;private/artwork/ART-176.webp;Pendente;
-ART-177;itens;mapa_reflexo;Croqui da cidade invertida;Catálogo de inventário;Registra a rota ao núcleo e à saída.;private/artwork/ART-177.webp;Pendente;
-ART-178;itens;arquivo_nomes;Índice dos desaparecidos;Catálogo de inventário;Memórias registradas, não garantia de retorno físico.;private/artwork/ART-178.webp;Pendente;
-ART-179;itens;inscricao;Transcrição do núcleo;Catálogo de inventário;Confirma o fechamento e a pausa final.;private/artwork/ART-179.webp;Pendente;
-ART-180;itens;lacres;Envelope lacrado;Catálogo de inventário;Protege uma cópia do índice durante o retorno.;private/artwork/ART-180.webp;Pendente;
-ART-181;itens;copia_final;Cópia de segurança dos nomes;Catálogo de inventário;Lista preparada para as testemunhas externas.;private/artwork/ART-181.webp;Pendente;
-ART-182;itens;anel_reunido;Anel de bronze reunido;Catálogo de inventário;"Instrumento de fechamento; não concede poderes extras.";private/artwork/ART-182.webp;Pendente;
-ART-183;itens;registro_fechamento;Registro do fechamento;Catálogo de inventário;Hora, testemunhas e resultado real da inversão.;private/artwork/ART-183.webp;Pendente;
-ART-184;itens;diario_final;Diário dos sobreviventes;Catálogo de inventário;Memória escrita da campanha, seus fatos e escolhas.;private/artwork/ART-184.webp;Pendente;
+ART-114;itens;lanterna;Lanterna;Catálogo de inventário;"Ilumina áreas escuras; uma carga dura uma cena de uso intenso.";private/artwork/ART-114.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-115;itens;pilhas;Conjunto de pilhas;Catálogo de inventário;Recarrega uma lanterna ou rádio compatível.;private/artwork/ART-115.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-116;itens;canivete;Canivete;Catálogo de inventário;"Ferramenta; como arma improvisada, 1D4.";private/artwork/ART-116.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-117;itens;celular;Celular;Catálogo de inventário;Câmera e anotações funcionam mesmo sem sinal.;private/artwork/ART-117.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-118;itens;agua;Garrafa de água;Catálogo de inventário;Uma porção de água.;private/artwork/ART-118.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-119;itens;curativo;Curativo;Catálogo de inventário;Consumível: recupera 1D4 de vida.;private/artwork/ART-119.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-120;itens;kit;Kit de primeiros socorros;Catálogo de inventário;Consumível: recupera 1D8 de vida.;private/artwork/ART-120.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-121;itens;caderno;Caderno;Catálogo de inventário;Registra nomes, horários e pistas.;private/artwork/ART-121.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-122;itens;radio;Rádio portátil;Catálogo de inventário;"Capta transmissões e interferências; não garante contato externo.";private/artwork/ART-122.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-123;itens;pe;Pé de cabra;Catálogo de inventário;"Abre obstáculos; dano 1D8.";private/artwork/ART-123.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-124;itens;mapa;Mapa rodoviário de 1986;Catálogo de inventário;Mostra a antiga ligação entre estrada e mina.;private/artwork/ART-124.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-125;itens;chave;Chave da hospedaria;Catálogo de inventário;"Abre o portão lateral e o quarto 2; não abre o quarto impossível.";private/artwork/ART-125.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-126;itens;foto;Fotografia da equipe de 1987;Catálogo de inventário;No verso: 47 nomes e a anotação 03:17.;private/artwork/ART-126.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-127;itens;fita;Fita cassete de 1987;Catálogo de inventário;"Gravação de emergência da mina; precisa de aparelho para ouvir.";private/artwork/ART-127.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-128;itens;gravador;Gravador de fita;Catálogo de inventário;Reproduz a fita cassete.;private/artwork/ART-128.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-129;itens;livro;Livro de hóspedes;Catálogo de inventário;"Registro de nomes; manter protegido. Original pode ser deixado com Nair.";private/artwork/ART-129.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-130;itens;sino;Fragmento de bronze;Catálogo de inventário;Artefato amaldiçoado: +3% exposição ao primeiro contato direto de cada personagem nesta cena.;private/artwork/ART-130.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-131;itens;bilhete;Bilhete de Artur;Catálogo de inventário;Contém a frase: não respondam ao segundo chamado.;private/artwork/ART-131.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-132;itens;corda;Corda de 10 m;Catálogo de inventário;Útil para auxílio em travessias e resgates.;private/artwork/ART-132.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-133;itens;gasolina;Galão de combustível;Catálogo de inventário;Uma reserva para o veículo.;private/artwork/ART-133.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-134;itens;fusivel;Fusível reserva;Catálogo de inventário;Pode restaurar a iluminação da hospedaria.;private/artwork/ART-134.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-135;itens;faca;Faca;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-135.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-136;itens;taco;Taco de madeira;Catálogo de inventário;Arma branca: 1D6.;private/artwork/ART-136.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-137;itens;machado;Machado;Catálogo de inventário;Arma branca: 1D10.;private/artwork/ART-137.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-138;itens;revolver;Revólver;Catálogo de inventário;Arma de fogo: 1D8. Munição controlada manualmente.;private/artwork/ART-138.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-139;itens;pistola;Pistola;Catálogo de inventário;Arma de fogo: 1D8.;private/artwork/ART-139.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-140;itens;espingarda;Espingarda;Catálogo de inventário;Arma de fogo: 2D6.;private/artwork/ART-140.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-141;itens;fuzil;Fuzil;Catálogo de inventário;Arma de fogo: 1D12.;private/artwork/ART-141.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-142;itens;municao;Munição (conjunto);Catálogo de inventário;Anotar calibre e quantidade nas notas.;private/artwork/ART-142.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-143;itens;comida;Ração / alimento;Catálogo de inventário;Uma porção de alimento.;private/artwork/ART-143.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-144;itens;espelho;Espelho de bolso;Catálogo de inventário;"Mostra reflexos anômalos; não é proteção garantida.";private/artwork/ART-144.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-145;itens;documento;Documento pessoal;Catálogo de inventário;"Comprova identidade; pode se tornar âncora narrativa.";private/artwork/ART-145.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-146;itens;sal;Saco de sal;Catálogo de inventário;"Material comum; não repele entidades por si só.";private/artwork/ART-146.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-147;itens;isqueiro;Isqueiro;Catálogo de inventário;Pequena fonte de luz.;private/artwork/ART-147.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-148;itens;relogio;Relógio de pulso;Catálogo de inventário;Pode servir de referência temporal, embora sujeito a anomalias.;private/artwork/ART-148.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-149;itens;chave7;Chave de latão 7;Catálogo de inventário;Abre a fechadura do quarto 7 enquanto a porta existe.;private/artwork/ART-149.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-150;itens;desenho_davi;Desenho de Davi;Catálogo de inventário;Sete portas e o selo do arquivo municipal.;private/artwork/ART-150.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-151;itens;carvao;Carvão de escrita;Catálogo de inventário;Permite registrar nomes em superfícies.;private/artwork/ART-151.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-152;itens;recibo_arquivo;Recibo municipal;Catálogo de inventário;Endereço do arquivo e número da caixa 47.;private/artwork/ART-152.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-153;itens;lista47;Lista de presença de 1987;Catálogo de inventário;"Quarenta e sete entradas; a última tem anotação hospitalar.";private/artwork/ART-153.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-154;itens;certidao;Certidão de Joaquim;Catálogo de inventário;Identifica parentesco de Elias e prontuário 47-B.;private/artwork/ART-154.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-155;itens;fita_joaquim;Depoimento de Joaquim;Catálogo de inventário;Relato gravado sobre a galeria e a médica Célia.;private/artwork/ART-155.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-156;itens;pulseira;Pulseira de internação 47-B;Catálogo de inventário;Identifica a entrada do arquivo clínico.;private/artwork/ART-156.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-157;itens;prontuario;Prontuário 47-B;Catálogo de inventário;Encaminhamento para ala B e assinatura de Célia.;private/artwork/ART-157.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-158;itens;cartao_lab;Cartão da ala B;Catálogo de inventário;Abre o laboratório e o depósito.;private/artwork/ART-158.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-159;itens;protocolo;Protocolo de Célia;Catálogo de inventário;Bronze, testemunhas e frequência invertida.;private/artwork/ART-159.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-160;itens;mapa_tunel;Mapa de serviço;Catálogo de inventário;Liga hospital, igreja e galeria de ventilação.;private/artwork/ART-160.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-161;itens;selo_bronze;Selo do sino;Catálogo de inventário;Molde das marcas do bronze original.;private/artwork/ART-161.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-162;itens;partitura;Partitura de inversão;Catálogo de inventário;"Grave, agudo, grave e silêncio; código fictício.";private/artwork/ART-162.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-163;itens;transmissor;Transmissor de ressonância;Catálogo de inventário;Peça fictícia que permite estudar a frequência do sino.;private/artwork/ART-163.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-164;itens;mapa_estacao;Mapa da estação elétrica;Catálogo de inventário;Marca gerador, sirene e abrigo municipal.;private/artwork/ART-164.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-165;itens;lanterna_reserva;Lanterna de manivela;Catálogo de inventário;Fonte de luz com recarga manual.;private/artwork/ART-165.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-166;itens;diario_augusto;Diário de turnos;Catálogo de inventário;A cada doze minutos uma parte da cidade se repete.;private/artwork/ART-166.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-167;itens;lista_abrigo;Lista de testemunhas;Catálogo de inventário;Registro dos moradores que o grupo efetivamente protegeu.;private/artwork/ART-167.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-168;itens;giz;Caixa de giz;Catálogo de inventário;Marca posições e tentativas durante o ciclo.;private/artwork/ART-168.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-169;itens;foto_escola;Fotografia escolar de 1987;Catálogo de inventário;Mostra o Peregrino perto do relógio.;private/artwork/ART-169.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-170;itens;ponteiro;Ponteiro de bronze;Catálogo de inventário;Peça do relógio-mestre, marcada 03:17.;private/artwork/ART-170.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-171;itens;registro_ciclo;Registro do ciclo interrompido;Catálogo de inventário;Duas assinaturas e a marca posterior a 03:17.;private/artwork/ART-171.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-172;itens;capacete;Capacete de mineração;Catálogo de inventário;"Proteção narrativa contra pequenos detritos; mestre pode dar vantagem pertinente.";private/artwork/ART-172.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-173;itens;corda_mina;Cabo de resgate;Catálogo de inventário;Cabo de apoio à travessia e retorno.;private/artwork/ART-173.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-174;itens;ordem_mina;Ordem de serviço de 1987;Catálogo de inventário;Comprova a retirada do bronze e o uso dos registros.;private/artwork/ART-174.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-175;itens;bronze2;Segunda metade do bronze;Catálogo de inventário;Peça original necessária à inversão da ressonância.;private/artwork/ART-175.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-176;itens;marcador_limiar;Marcador de retorno;Catálogo de inventário;Indica a rota ancorada de volta à galeria.;private/artwork/ART-176.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-177;itens;mapa_reflexo;Croqui da cidade invertida;Catálogo de inventário;Registra a rota ao núcleo e à saída.;private/artwork/ART-177.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-178;itens;arquivo_nomes;Índice dos desaparecidos;Catálogo de inventário;Memórias registradas, não garantia de retorno físico.;private/artwork/ART-178.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-179;itens;inscricao;Transcrição do núcleo;Catálogo de inventário;Confirma o fechamento e a pausa final.;private/artwork/ART-179.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-180;itens;lacres;Envelope lacrado;Catálogo de inventário;Protege uma cópia do índice durante o retorno.;private/artwork/ART-180.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-181;itens;copia_final;Cópia de segurança dos nomes;Catálogo de inventário;Lista preparada para as testemunhas externas.;private/artwork/ART-181.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-182;itens;anel_reunido;Anel de bronze reunido;Catálogo de inventário;"Instrumento de fechamento; não concede poderes extras.";private/artwork/ART-182.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-183;itens;registro_fechamento;Registro do fechamento;Catálogo de inventário;Hora, testemunhas e resultado real da inversão.;private/artwork/ART-183.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
+ART-184;itens;diario_final;Diário dos sobreviventes;Catálogo de inventário;Memória escrita da campanha, seus fatos e escolhas.;private/artwork/ART-184.webp;Pronta;Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)
 ART-185;mapas;street;Cidade e estradas;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-185.webp;Pendente;
 ART-186;mapas;room;Hospedaria / quarto;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-186.webp;Pendente;
 ART-187;mapas;hospital;Hospital;Mapa de exploração;Vista superior, sem segredos e sem marcações de itens ocultos.;private/artwork/ART-187.webp;Pendente;
