@@ -700,7 +700,8 @@
     "context": "Bestiário",
     "brief": "Pessoa aparentemente normal com olhar fixo, sem piscar.",
     "file": "private/artwork/ART-064.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Retrato genérico do Imitador (V8; não específico de Célia)"
   },
   {
     "id": "ART-065",
@@ -710,7 +711,8 @@
     "context": "Bestiário",
     "brief": "Figura alta e impossível, ao fim de um corredor.",
     "file": "private/artwork/ART-065.webp",
-    "status": "Pendente"
+    "status": "Provisória",
+    "source": "Recorte de ART-018"
   },
   {
     "id": "ART-066",
@@ -720,7 +722,8 @@
     "context": "Bestiário",
     "brief": "Presença incorpórea sugerida por rádio e distorção sonora.",
     "file": "private/artwork/ART-066.webp",
-    "status": "Pendente"
+    "status": "Provisória",
+    "source": "Composição ART-011 + ART-122"
   },
   {
     "id": "ART-067",
@@ -730,7 +733,8 @@
     "context": "Bestiário",
     "brief": "Silhueta humana borrada como se faltasse na memória.",
     "file": "private/artwork/ART-067.webp",
-    "status": "Pendente"
+    "status": "Provisória",
+    "source": "Recorte de ART-024"
   },
   {
     "id": "ART-068",
@@ -740,7 +744,8 @@
     "context": "Bestiário",
     "brief": "Pessoa de aparência invariável em fotografias de épocas diferentes.",
     "file": "private/artwork/ART-068.webp",
-    "status": "Pendente"
+    "status": "Provisória",
+    "source": "Recorte de ART-039"
   },
   {
     "id": "ART-069",
@@ -1200,7 +1205,8 @@
     "context": "Catálogo de inventário",
     "brief": "Ilumina áreas escuras; uma carga dura uma cena de uso intenso.",
     "file": "private/artwork/ART-114.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-115",
@@ -1210,7 +1216,8 @@
     "context": "Catálogo de inventário",
     "brief": "Recarrega uma lanterna ou rádio compatível.",
     "file": "private/artwork/ART-115.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-116",
@@ -1220,7 +1227,8 @@
     "context": "Catálogo de inventário",
     "brief": "Ferramenta; como arma improvisada, 1D4.",
     "file": "private/artwork/ART-116.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-117",
@@ -1230,7 +1238,8 @@
     "context": "Catálogo de inventário",
     "brief": "Câmera e anotações funcionam mesmo sem sinal.",
     "file": "private/artwork/ART-117.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-118",
@@ -1240,7 +1249,8 @@
     "context": "Catálogo de inventário",
     "brief": "Uma porção de água.",
     "file": "private/artwork/ART-118.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-119",
@@ -1250,7 +1260,8 @@
     "context": "Catálogo de inventário",
     "brief": "Consumível: recupera 1D4 de vida.",
     "file": "private/artwork/ART-119.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-120",
@@ -1260,7 +1271,8 @@
     "context": "Catálogo de inventário",
     "brief": "Consumível: recupera 1D8 de vida.",
     "file": "private/artwork/ART-120.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-121",
@@ -1270,7 +1282,8 @@
     "context": "Catálogo de inventário",
     "brief": "Registra nomes, horários e pistas.",
     "file": "private/artwork/ART-121.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-122",
@@ -1280,7 +1293,8 @@
     "context": "Catálogo de inventário",
     "brief": "Capta transmissões e interferências; não garante contato externo.",
     "file": "private/artwork/ART-122.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-123",
@@ -1290,7 +1304,8 @@
     "context": "Catálogo de inventário",
     "brief": "Abre obstáculos; dano 1D8.",
     "file": "private/artwork/ART-123.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-124",
@@ -1300,7 +1315,8 @@
     "context": "Catálogo de inventário",
     "brief": "Mostra a antiga ligação entre estrada e mina.",
     "file": "private/artwork/ART-124.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-125",
@@ -1310,7 +1326,8 @@
     "context": "Catálogo de inventário",
     "brief": "Abre o portão lateral e o quarto 2; não abre o quarto impossível.",
     "file": "private/artwork/ART-125.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-126",
@@ -1320,7 +1337,8 @@
     "context": "Catálogo de inventário",
     "brief": "No verso: 47 nomes e a anotação 03:17.",
     "file": "private/artwork/ART-126.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-127",
@@ -1330,7 +1348,8 @@
     "context": "Catálogo de inventário",
     "brief": "Gravação de emergência da mina; precisa de aparelho para ouvir.",
     "file": "private/artwork/ART-127.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-128",
@@ -1340,7 +1359,8 @@
     "context": "Catálogo de inventário",
     "brief": "Reproduz a fita cassete.",
     "file": "private/artwork/ART-128.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-129",
@@ -1350,7 +1370,8 @@
     "context": "Catálogo de inventário",
     "brief": "Registro de nomes; manter protegido. Original pode ser deixado com Nair.",
     "file": "private/artwork/ART-129.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-130",
@@ -1360,7 +1381,8 @@
     "context": "Catálogo de inventário",
     "brief": "Artefato amaldiçoado: +3% exposição ao primeiro contato direto de cada personagem nesta cena.",
     "file": "private/artwork/ART-130.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-131",
@@ -1370,7 +1392,8 @@
     "context": "Catálogo de inventário",
     "brief": "Contém a frase: não respondam ao segundo chamado.",
     "file": "private/artwork/ART-131.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-132",
@@ -1380,7 +1403,8 @@
     "context": "Catálogo de inventário",
     "brief": "Útil para auxílio em travessias e resgates.",
     "file": "private/artwork/ART-132.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-133",
@@ -1390,7 +1414,8 @@
     "context": "Catálogo de inventário",
     "brief": "Uma reserva para o veículo.",
     "file": "private/artwork/ART-133.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-134",
@@ -1400,7 +1425,8 @@
     "context": "Catálogo de inventário",
     "brief": "Pode restaurar a iluminação da hospedaria.",
     "file": "private/artwork/ART-134.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-135",
@@ -1410,7 +1436,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma branca: 1D6.",
     "file": "private/artwork/ART-135.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-136",
@@ -1420,7 +1447,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma branca: 1D6.",
     "file": "private/artwork/ART-136.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-137",
@@ -1430,7 +1458,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma branca: 1D10.",
     "file": "private/artwork/ART-137.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-138",
@@ -1440,7 +1469,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma de fogo: 1D8. Munição controlada manualmente.",
     "file": "private/artwork/ART-138.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-139",
@@ -1450,7 +1480,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma de fogo: 1D8.",
     "file": "private/artwork/ART-139.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-140",
@@ -1460,7 +1491,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma de fogo: 2D6.",
     "file": "private/artwork/ART-140.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-141",
@@ -1470,7 +1502,8 @@
     "context": "Catálogo de inventário",
     "brief": "Arma de fogo: 1D12.",
     "file": "private/artwork/ART-141.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-142",
@@ -1480,7 +1513,8 @@
     "context": "Catálogo de inventário",
     "brief": "Anotar calibre e quantidade nas notas.",
     "file": "private/artwork/ART-142.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-143",
@@ -1490,7 +1524,8 @@
     "context": "Catálogo de inventário",
     "brief": "Uma porção de alimento.",
     "file": "private/artwork/ART-143.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-144",
@@ -1500,7 +1535,8 @@
     "context": "Catálogo de inventário",
     "brief": "Mostra reflexos anômalos; não é proteção garantida.",
     "file": "private/artwork/ART-144.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-145",
@@ -1510,7 +1546,8 @@
     "context": "Catálogo de inventário",
     "brief": "Comprova identidade; pode se tornar âncora narrativa.",
     "file": "private/artwork/ART-145.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-146",
@@ -1520,7 +1557,8 @@
     "context": "Catálogo de inventário",
     "brief": "Material comum; não repele entidades por si só.",
     "file": "private/artwork/ART-146.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-147",
@@ -1530,7 +1568,8 @@
     "context": "Catálogo de inventário",
     "brief": "Pequena fonte de luz.",
     "file": "private/artwork/ART-147.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-148",
@@ -1540,7 +1579,8 @@
     "context": "Catálogo de inventário",
     "brief": "Pode servir de referência temporal, embora sujeito a anomalias.",
     "file": "private/artwork/ART-148.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-149",
@@ -1550,7 +1590,8 @@
     "context": "Catálogo de inventário",
     "brief": "Abre a fechadura do quarto 7 enquanto a porta existe.",
     "file": "private/artwork/ART-149.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-150",
@@ -1560,7 +1601,8 @@
     "context": "Catálogo de inventário",
     "brief": "Sete portas e o selo do arquivo municipal.",
     "file": "private/artwork/ART-150.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-151",
@@ -1570,7 +1612,8 @@
     "context": "Catálogo de inventário",
     "brief": "Permite registrar nomes em superfícies.",
     "file": "private/artwork/ART-151.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-152",
@@ -1580,7 +1623,8 @@
     "context": "Catálogo de inventário",
     "brief": "Endereço do arquivo e número da caixa 47.",
     "file": "private/artwork/ART-152.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-153",
@@ -1590,7 +1634,8 @@
     "context": "Catálogo de inventário",
     "brief": "Quarenta e sete entradas; a última tem anotação hospitalar.",
     "file": "private/artwork/ART-153.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-154",
@@ -1600,7 +1645,8 @@
     "context": "Catálogo de inventário",
     "brief": "Identifica parentesco de Elias e prontuário 47-B.",
     "file": "private/artwork/ART-154.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-155",
@@ -1610,7 +1656,8 @@
     "context": "Catálogo de inventário",
     "brief": "Relato gravado sobre a galeria e a médica Célia.",
     "file": "private/artwork/ART-155.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-156",
@@ -1620,7 +1667,8 @@
     "context": "Catálogo de inventário",
     "brief": "Identifica a entrada do arquivo clínico.",
     "file": "private/artwork/ART-156.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-157",
@@ -1630,7 +1678,8 @@
     "context": "Catálogo de inventário",
     "brief": "Encaminhamento para ala B e assinatura de Célia.",
     "file": "private/artwork/ART-157.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-158",
@@ -1640,7 +1689,8 @@
     "context": "Catálogo de inventário",
     "brief": "Abre o laboratório e o depósito.",
     "file": "private/artwork/ART-158.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-159",
@@ -1650,7 +1700,8 @@
     "context": "Catálogo de inventário",
     "brief": "Bronze, testemunhas e frequência invertida.",
     "file": "private/artwork/ART-159.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-160",
@@ -1660,7 +1711,8 @@
     "context": "Catálogo de inventário",
     "brief": "Liga hospital, igreja e galeria de ventilação.",
     "file": "private/artwork/ART-160.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-161",
@@ -1670,7 +1722,8 @@
     "context": "Catálogo de inventário",
     "brief": "Molde das marcas do bronze original.",
     "file": "private/artwork/ART-161.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-162",
@@ -1680,7 +1733,8 @@
     "context": "Catálogo de inventário",
     "brief": "Grave, agudo, grave e silêncio; código fictício.",
     "file": "private/artwork/ART-162.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-163",
@@ -1690,7 +1744,8 @@
     "context": "Catálogo de inventário",
     "brief": "Peça fictícia que permite estudar a frequência do sino.",
     "file": "private/artwork/ART-163.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-164",
@@ -1700,7 +1755,8 @@
     "context": "Catálogo de inventário",
     "brief": "Marca gerador, sirene e abrigo municipal.",
     "file": "private/artwork/ART-164.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-165",
@@ -1710,7 +1766,8 @@
     "context": "Catálogo de inventário",
     "brief": "Fonte de luz com recarga manual.",
     "file": "private/artwork/ART-165.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-166",
@@ -1720,7 +1777,8 @@
     "context": "Catálogo de inventário",
     "brief": "A cada doze minutos uma parte da cidade se repete.",
     "file": "private/artwork/ART-166.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-167",
@@ -1730,7 +1788,8 @@
     "context": "Catálogo de inventário",
     "brief": "Registro dos moradores que o grupo efetivamente protegeu.",
     "file": "private/artwork/ART-167.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-168",
@@ -1740,7 +1799,8 @@
     "context": "Catálogo de inventário",
     "brief": "Marca posições e tentativas durante o ciclo.",
     "file": "private/artwork/ART-168.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-169",
@@ -1750,7 +1810,8 @@
     "context": "Catálogo de inventário",
     "brief": "Mostra o Peregrino perto do relógio.",
     "file": "private/artwork/ART-169.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-170",
@@ -1760,7 +1821,8 @@
     "context": "Catálogo de inventário",
     "brief": "Peça do relógio-mestre, marcada 03:17.",
     "file": "private/artwork/ART-170.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-171",
@@ -1770,7 +1832,8 @@
     "context": "Catálogo de inventário",
     "brief": "Duas assinaturas e a marca posterior a 03:17.",
     "file": "private/artwork/ART-171.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-172",
@@ -1780,7 +1843,8 @@
     "context": "Catálogo de inventário",
     "brief": "Proteção narrativa contra pequenos detritos; mestre pode dar vantagem pertinente.",
     "file": "private/artwork/ART-172.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-173",
@@ -1790,7 +1854,8 @@
     "context": "Catálogo de inventário",
     "brief": "Cabo de apoio à travessia e retorno.",
     "file": "private/artwork/ART-173.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-174",
@@ -1800,7 +1865,8 @@
     "context": "Catálogo de inventário",
     "brief": "Comprova a retirada do bronze e o uso dos registros.",
     "file": "private/artwork/ART-174.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-175",
@@ -1810,7 +1876,8 @@
     "context": "Catálogo de inventário",
     "brief": "Peça original necessária à inversão da ressonância.",
     "file": "private/artwork/ART-175.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-176",
@@ -1820,7 +1887,8 @@
     "context": "Catálogo de inventário",
     "brief": "Indica a rota ancorada de volta à galeria.",
     "file": "private/artwork/ART-176.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-177",
@@ -1830,7 +1898,8 @@
     "context": "Catálogo de inventário",
     "brief": "Registra a rota ao núcleo e à saída.",
     "file": "private/artwork/ART-177.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-178",
@@ -1840,7 +1909,8 @@
     "context": "Catálogo de inventário",
     "brief": "Memórias registradas, não garantia de retorno físico.",
     "file": "private/artwork/ART-178.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-179",
@@ -1850,7 +1920,8 @@
     "context": "Catálogo de inventário",
     "brief": "Confirma o fechamento e a pausa final.",
     "file": "private/artwork/ART-179.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-180",
@@ -1860,7 +1931,8 @@
     "context": "Catálogo de inventário",
     "brief": "Protege uma cópia do índice durante o retorno.",
     "file": "private/artwork/ART-180.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-181",
@@ -1870,7 +1942,8 @@
     "context": "Catálogo de inventário",
     "brief": "Lista preparada para as testemunhas externas.",
     "file": "private/artwork/ART-181.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-182",
@@ -1880,7 +1953,8 @@
     "context": "Catálogo de inventário",
     "brief": "Instrumento de fechamento; não concede poderes extras.",
     "file": "private/artwork/ART-182.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-183",
@@ -1890,7 +1964,8 @@
     "context": "Catálogo de inventário",
     "brief": "Hora, testemunhas e resultado real da inversão.",
     "file": "private/artwork/ART-183.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-184",
@@ -1900,7 +1975,8 @@
     "context": "Catálogo de inventário",
     "brief": "Memória escrita da campanha, seus fatos e escolhas.",
     "file": "private/artwork/ART-184.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "Pacote VEU_Inventario_Completo_71_Artes (com ressalvas de revisão)"
   },
   {
     "id": "ART-185",
