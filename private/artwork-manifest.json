@@ -2187,5 +2187,27 @@
     "file": "private/artwork/ART-199.webp",
     "status": "Pronta",
     "source": "VEU_Identidade_Visual_ART-197_a_199.zip"
+  },
+  {
+    "id": "ART-200",
+    "category": "mapas",
+    "key": "atlas-mestre",
+    "title": "Atlas de Santa Bruma",
+    "context": "Reservado ao mestre",
+    "brief": "Mapa ficcional sem escala, localizações narrativas; não publicar.",
+    "file": "private/artwork/ART-200.webp",
+    "status": "Pronta",
+    "source": "Cartografia raster V11"
+  },
+  {
+    "id": "ART-201",
+    "category": "mapas",
+    "key": "estrada-47",
+    "title": "Estrada — quilômetro 47",
+    "context": "Capítulo 01 · reservado ao mestre",
+    "brief": "Mapa ficcional do marco 47 e laço da estrada; não publicar.",
+    "file": "private/artwork/ART-201.webp",
+    "status": "Pronta",
+    "source": "Cartografia raster V11"
   }
 ]
