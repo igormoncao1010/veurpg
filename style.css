@@ -30,3 +30,32 @@ button,input,select,textarea{border-radius:5px}button{background:linear-gradient
 @media print{.v9-master-page .app,.v9-masthead{display:none!important}body{background:white!important;color:black!important}}
 /* Keep radio controls compact: the inherited form rule otherwise expands them to 100%. */
 .v9-target{display:grid;grid-template-columns:16px 34px minmax(0,1fr);align-items:center;min-height:54px;min-width:0}.v9-target input[type=radio]{width:16px;height:16px;margin:0;padding:0;min-width:0;box-shadow:none}.v9-target span{overflow-wrap:anywhere;word-break:normal}.v9-target .portrait{grid-column:2}.v9-target>span{grid-column:3}.v9-masthead .sidebottom small{display:block}.v9-masthead .nav button.active .v9-nav-icon{color:#fff0de}
+
+/* V9.1 — cabeçalho compacto: seletor e ações em uma linha */
+.v9-masthead {grid-template-columns:minmax(200px, .8fr) minmax(410px, auto) minmax(0, 1.2fr);gap:8px 16px;padding-block:8px;}
+.v9-masthead .brand strong{font-size:42px;}
+.v9-masthead .workspace-box{display:flex;align-items:center;flex-wrap:nowrap;gap:7px;padding:5px 7px;min-width:0;max-width:100%;}
+.v9-masthead .workspace-box > small{white-space:nowrap;font-size:10px;flex:0 0 auto;}
+.v9-masthead .workspace-box > select{flex:1 1 165px;width:165px;min-width:0;max-width:240px;height:34px;padding:4px 8px;font-size:13px;}
+.v9-masthead .workspace-box > .row{display:flex;flex-wrap:nowrap;flex:0 0 auto;gap:5px;align-items:center;}
+.v9-masthead .workspace-box button{white-space:nowrap;min-height:34px;font-size:11px;padding:5px 9px;}
+@media(max-width:1180px){
+ .v9-masthead{grid-template-columns:minmax(155px,1fr) minmax(0,2fr);gap:7px 12px;}
+ .v9-masthead .sidebottom{grid-column:1/-1;justify-content:flex-end;}
+ .v9-masthead .workspace-box > select{max-width:none;}
+}
+@media(max-width:720px){
+ .v9-masthead{grid-template-columns:minmax(0,1fr);}
+ .v9-masthead .brand strong{font-size:33px;}
+ .v9-masthead .workspace-box{grid-column:1/-1;width:100%;}
+ .v9-masthead .workspace-box > select{flex:1 1 0;width:auto;max-width:none;}
+ .v9-masthead .sidebottom{justify-content:flex-start;}
+}
+@media(max-width:480px){
+ .v9-masthead .workspace-box > small{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+ .v9-masthead .workspace-box{gap:5px;padding:4px;}
+ .v9-masthead .workspace-box button{font-size:10px;padding:5px 7px;}
+}
+
+/* V10 */
+.v10-brand-title img{display:block;width:145px;max-height:66px;object-fit:contain;object-position:left center}.v9-player-header .v10-brand-title img{width:110px;max-height:50px}.auth-wrap{background:linear-gradient(90deg,rgba(8,7,7,.85),rgba(8,7,7,.65)),url('/theme/veu-splash.webp') center/cover no-repeat}.auth-card{background:rgba(18,14,13,.94)}.v10-guide{border-left:3px solid #a57b54;margin-bottom:14px}.v10-item-kind{color:#bca184}.v9-player-battle{scroll-margin-top:12px}#v10-profile{scroll-margin-top:12px}
