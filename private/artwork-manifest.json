@@ -711,8 +711,8 @@
     "context": "Bestiário",
     "brief": "Figura alta e impossível, ao fim de um corredor.",
     "file": "private/artwork/ART-065.webp",
-    "status": "Provisória",
-    "source": "Recorte de ART-018"
+    "status": "Pronta",
+    "source": "figura_sombria_no_corredor_abandonado.png"
   },
   {
     "id": "ART-066",
@@ -722,8 +722,8 @@
     "context": "Bestiário",
     "brief": "Presença incorpórea sugerida por rádio e distorção sonora.",
     "file": "private/artwork/ART-066.webp",
-    "status": "Provisória",
-    "source": "Composição ART-011 + ART-122"
+    "status": "Revisar",
+    "source": "entidade_sonora_das_mil_faces.png"
   },
   {
     "id": "ART-067",
@@ -733,8 +733,8 @@
     "context": "Bestiário",
     "brief": "Silhueta humana borrada como se faltasse na memória.",
     "file": "private/artwork/ART-067.webp",
-    "status": "Provisória",
-    "source": "Recorte de ART-024"
+    "status": "Revisar",
+    "source": "monstro_esquelético_no_arquivo_abandonado.png"
   },
   {
     "id": "ART-068",
@@ -744,8 +744,8 @@
     "context": "Bestiário",
     "brief": "Pessoa de aparência invariável em fotografias de épocas diferentes.",
     "file": "private/artwork/ART-068.webp",
-    "status": "Provisória",
-    "source": "Recorte de ART-039"
+    "status": "Revisar",
+    "source": "peregrino_macabro_sob_a_lua_rubra.png"
   },
   {
     "id": "ART-069",
@@ -755,7 +755,8 @@
     "context": "Capítulo 01 · Estrada — km 47",
     "brief": "O rádio desligado registra 03:17. Pista essencial; o visor revela mesmo se falharem.",
     "file": "private/artwork/ART-069.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "rádio_antigo_sob_chuva_e_ferrugem.png"
   },
   {
     "id": "ART-070",
@@ -765,7 +766,8 @@
     "context": "Capítulo 01 · Curva do marco 47",
     "brief": "Não respondam a chamados que peçam seus nomes. A escrita é de Artur.",
     "file": "private/artwork/ART-070.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "placa_de_santa_bruma_em_ruínas.png"
   },
   {
     "id": "ART-071",
@@ -775,7 +777,8 @@
     "context": "Capítulo 01 · Praça do Sino / Hospedaria São Miguel",
     "brief": "Fotografia com 47 nomes e 03:17. Nair pode descrever a foto se não a recolherem.",
     "file": "private/artwork/ART-071.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-072",
@@ -785,7 +788,8 @@
     "context": "Capítulo 01 · Praça / delegacia / posto rodoviário",
     "brief": "“03:17. Quarenta e sete na galeria. Se ouvirem a própria voz, não respondam.”",
     "file": "private/artwork/ART-072.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "gravador_portátil_de_emergência.png"
   },
   {
     "id": "ART-073",
@@ -795,7 +799,8 @@
     "context": "Capítulo 01 · Praça / delegacia / posto rodoviário",
     "brief": "Artur foi visto no marco 47. Há uma anotação de ronda no posto ou no mural.",
     "file": "private/artwork/ART-073.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-074",
@@ -805,7 +810,8 @@
     "context": "Capítulo 01 · Estrada circular — marco 47",
     "brief": "O marco 47 se repete independentemente da direção; a saída comum está bloqueada.",
     "file": "private/artwork/ART-074.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-075",
@@ -815,7 +821,8 @@
     "context": "Capítulo 01 · Abrigo de manutenção / caminho da praça",
     "brief": "O nome escrito permanece quando uma memória ou crachá desaparece.",
     "file": "private/artwork/ART-075.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-076",
@@ -825,7 +832,8 @@
     "context": "Capítulo 01 · Abrigo de manutenção / caminho da praça",
     "brief": "A Voz pede o nome; não responder e manter registros ajuda a proteger o grupo.",
     "file": "private/artwork/ART-076.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-077",
@@ -835,7 +843,8 @@
     "context": "Capítulo 01 · Hospedaria / Praça do Sino",
     "brief": "Uma porta impossível aparece às 03:17; é o gancho indispensável para o capítulo 2.",
     "file": "private/artwork/ART-077.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "porta_sete_relíquia_do_hotel_assombrado.png"
   },
   {
     "id": "ART-078",
@@ -845,7 +854,8 @@
     "context": "Capítulo 02 · Hospedaria São Miguel",
     "brief": "A planta original tem seis quartos; o sétimo nasce às 03:17.",
     "file": "private/artwork/ART-078.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-079",
@@ -855,7 +865,8 @@
     "context": "Capítulo 02 · Quarto 7",
     "brief": "O desenho mostra o selo de Artur e a lista de 47 nomes.",
     "file": "private/artwork/ART-079.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-080",
@@ -865,7 +876,8 @@
     "context": "Capítulo 02 · Quarto 7 / corredor",
     "brief": "Uma memória escrita e corroborada impede a falsa saída da Voz.",
     "file": "private/artwork/ART-080.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-081",
@@ -875,7 +887,8 @@
     "context": "Capítulo 02 · Hospedaria São Miguel",
     "brief": "Os registros originais do acidente estão no arquivo municipal.",
     "file": "private/artwork/ART-081.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "caixa_arquivística_envelhecida_47.png"
   },
   {
     "id": "ART-082",
@@ -885,7 +898,8 @@
     "context": "Capítulo 03 · Arquivo municipal",
     "brief": "Joaquim Moura é o único sobrevivente registrado; destino: hospital.",
     "file": "private/artwork/ART-082.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-083",
@@ -895,7 +909,8 @@
     "context": "Capítulo 03 · Cartório",
     "brief": "O hospital registrou a transferência de Joaquim em 1987.",
     "file": "private/artwork/ART-083.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-084",
@@ -905,7 +920,8 @@
     "context": "Capítulo 03 · Casa dos Moura",
     "brief": "Célia manteve um registro independente e a igreja recebeu uma cópia.",
     "file": "private/artwork/ART-084.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-085",
@@ -915,7 +931,8 @@
     "context": "Capítulo 03 · Praça do Sino",
     "brief": "O registro 47-B abre a investigação do hospital desativado.",
     "file": "private/artwork/ART-085.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-086",
@@ -925,7 +942,8 @@
     "context": "Capítulo 04 · Hospital Santa Bruma",
     "brief": "Célia transferiu Joaquim para observação no laboratório.",
     "file": "private/artwork/ART-086.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-087",
@@ -935,7 +953,8 @@
     "context": "Capítulo 04 · Ala B",
     "brief": "O Imitador reproduz aparência, mas não a verificação escrita.",
     "file": "private/artwork/ART-087.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-088",
@@ -945,7 +964,8 @@
     "context": "Capítulo 04 · Laboratório subterrâneo",
     "brief": "A sacristia conserva a sequência de frequência.",
     "file": "private/artwork/ART-088.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-089",
@@ -955,7 +975,8 @@
     "context": "Capítulo 04 · Depósito / saída de serviço",
     "brief": "A sacristia possui acesso aos registros da mina.",
     "file": "private/artwork/ART-089.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-090",
@@ -965,7 +986,8 @@
     "context": "Capítulo 05 · Igreja de Santa Bruma",
     "brief": "O sino tem a mesma assinatura do anel hospitalar.",
     "file": "private/artwork/ART-090.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-091",
@@ -975,7 +997,8 @@
     "context": "Capítulo 05 · Sacristia",
     "brief": "A ordem final é grave-agudo-grave-silêncio.",
     "file": "private/artwork/ART-091.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-092",
@@ -985,7 +1008,8 @@
     "context": "Capítulo 05 · Nave da igreja",
     "brief": "A Voz depende da transmissão do sino para ampliar seu alcance.",
     "file": "private/artwork/ART-092.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "coro_mecânico_amplificador_de_sinos_enferrujado.png"
   },
   {
     "id": "ART-093",
@@ -995,7 +1019,8 @@
     "context": "Capítulo 05 · Pátio da igreja",
     "brief": "A estação é a única fonte de energia estável.",
     "file": "private/artwork/ART-093.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-094",
@@ -1005,7 +1030,8 @@
     "context": "Capítulo 06 · Rua da estação",
     "brief": "Manter observação alternada retarda o Homem do Corredor.",
     "file": "private/artwork/ART-094.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-095",
@@ -1015,7 +1041,8 @@
     "context": "Capítulo 06 · Estação elétrica",
     "brief": "O ciclo é registrado por um relógio na escola municipal.",
     "file": "private/artwork/ART-095.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-096",
@@ -1025,7 +1052,8 @@
     "context": "Capítulo 06 · Abrigo municipal",
     "brief": "Os nomes registrados poderão sustentar a âncora final.",
     "file": "private/artwork/ART-096.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-097",
@@ -1035,7 +1063,8 @@
     "context": "Capítulo 06 · Pátio da escola",
     "brief": "A primeira repetição começa na sala de aula 3.",
     "file": "private/artwork/ART-097.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-098",
@@ -1045,7 +1074,8 @@
     "context": "Capítulo 07 · Escola / sala 3",
     "brief": "O relógio controla a duração local, não o tempo do mundo.",
     "file": "private/artwork/ART-098.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-099",
@@ -1055,7 +1085,8 @@
     "context": "Capítulo 07 · Corredor da escola",
     "brief": "A imagem repete o instante da ruptura de 1987.",
     "file": "private/artwork/ART-099.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Evidencias_Lote_4_ART-099_a_105.zip"
   },
   {
     "id": "ART-100",
@@ -1065,7 +1096,8 @@
     "context": "Capítulo 07 · Sala de manutenção escolar",
     "brief": "A repetição pode ser rompida por frequência e testemunhas.",
     "file": "private/artwork/ART-100.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Evidencias_Lote_4_ART-099_a_105.zip"
   },
   {
     "id": "ART-101",
@@ -1075,7 +1107,8 @@
     "context": "Capítulo 07 · Saída da escola / poço",
     "brief": "A mina antiga está acessível sem abrir o portão lacrado.",
     "file": "private/artwork/ART-101.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-102",
@@ -1085,7 +1118,8 @@
     "context": "Capítulo 08 · Poço da mina",
     "brief": "A galeria de ventilação permanece fora da ressonância direta.",
     "file": "private/artwork/ART-102.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Evidencias_Lote_4_ART-099_a_105.zip"
   },
   {
     "id": "ART-103",
@@ -1095,7 +1129,8 @@
     "context": "Capítulo 08 · Galeria de trabalho",
     "brief": "Retirar bronze e transmitir nomes abriu a ressonância.",
     "file": "private/artwork/ART-103.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Evidencias_Lote_4_ART-099_a_105.zip"
   },
   {
     "id": "ART-104",
@@ -1105,7 +1140,8 @@
     "context": "Capítulo 08 · Câmara de bronze",
     "brief": "A peça deve ser reunida à primeira metade no núcleo.",
     "file": "private/artwork/ART-104.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-105",
@@ -1115,7 +1151,8 @@
     "context": "Capítulo 08 · Porta da galeria",
     "brief": "O Abismo copia lugares e nomes, não é um mundo seguro.",
     "file": "private/artwork/ART-105.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-106",
@@ -1125,7 +1162,8 @@
     "context": "Capítulo 09 · Santa Bruma / reflexo",
     "brief": "A praça é um ponto de ressonância, não uma saída comum.",
     "file": "private/artwork/ART-106.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-107",
@@ -1135,7 +1173,8 @@
     "context": "Capítulo 09 · Arquivo invertido",
     "brief": "As vítimas podem ser lembradas se o índice sobreviver ao fechamento.",
     "file": "private/artwork/ART-107.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-108",
@@ -1145,7 +1184,8 @@
     "context": "Capítulo 09 · Núcleo do Abismo",
     "brief": "Bronze, testemunhas e grave-agudo-grave-silêncio fecham a ressonância.",
     "file": "private/artwork/ART-108.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-109",
@@ -1155,7 +1195,8 @@
     "context": "Capítulo 09 · Limiar / retorno à mina",
     "brief": "Às 03:17 o sino pode ser invertido com a equipe reunida.",
     "file": "private/artwork/ART-109.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-110",
@@ -1165,7 +1206,8 @@
     "context": "Capítulo 10 · Praça do Sino",
     "brief": "Duas testemunhas confirmam fatos e nomes por escrito.",
     "file": "private/artwork/ART-110.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-111",
@@ -1175,7 +1217,8 @@
     "context": "Capítulo 10 · Torre do sino",
     "brief": "O sinal pode ser invertido enquanto a âncora está estável.",
     "file": "private/artwork/ART-111.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-112",
@@ -1185,7 +1228,8 @@
     "context": "Capítulo 10 · Torre / praça",
     "brief": "O silêncio interrompe a transmissão de nomes.",
     "file": "private/artwork/ART-112.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-113",
@@ -1195,7 +1239,8 @@
     "context": "Capítulo 10 · Estrada / epílogo",
     "brief": "O destino de Santa Bruma depende do fechamento e das testemunhas.",
     "file": "private/artwork/ART-113.webp",
-    "status": "Pendente"
+    "status": "Adaptada",
+    "source": "Cartão digital — texto do catálogo oficial; substitui arte contraditória"
   },
   {
     "id": "ART-114",
@@ -1986,7 +2031,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-185.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "mapa_de_santa_bruma_véu.png"
   },
   {
     "id": "ART-186",
@@ -1996,7 +2042,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-186.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "planta_impossível_da_hospedaria_são_miguel.png"
   },
   {
     "id": "ART-187",
@@ -2006,7 +2053,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-187.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "mapa_de_exploração_hospital_santa_bruma.png"
   },
   {
     "id": "ART-188",
@@ -2016,7 +2064,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-188.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "mapa_da_igreja_de_santa_bruma.png"
   },
   {
     "id": "ART-189",
@@ -2026,7 +2075,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-189.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "mapa_da_mina_e_cidade_invertida.png"
   },
   {
     "id": "ART-190",
@@ -2036,7 +2086,8 @@
     "context": "Mapa de exploração",
     "brief": "Vista superior, sem segredos e sem marcações de itens ocultos.",
     "file": "private/artwork/ART-190.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "mapa_da_mina_e_cidade_invertida.png"
   },
   {
     "id": "ART-191",
@@ -2046,7 +2097,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-191.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "véu_sobreviventes_ao_amanhecer.png"
   },
   {
     "id": "ART-192",
@@ -2056,7 +2108,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-192.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "memória_preservada_final_em_santa_bruma.png"
   },
   {
     "id": "ART-193",
@@ -2066,7 +2119,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-193.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "véu_o_último_sacrifício.png"
   },
   {
     "id": "ART-194",
@@ -2076,7 +2130,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-194.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "corrupção_em_santa_bruma.png"
   },
   {
     "id": "ART-195",
@@ -2086,7 +2141,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-195.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "véu_fracasso_em_santa_bruma.png"
   },
   {
     "id": "ART-196",
@@ -2096,7 +2152,8 @@
     "context": "Epílogo",
     "brief": "Ilustração horizontal, sem título.",
     "file": "private/artwork/ART-196.webp",
-    "status": "Pendente"
+    "status": "Revisar",
+    "source": "véu_o_segredo_final.png"
   },
   {
     "id": "ART-197",
@@ -2106,7 +2163,8 @@
     "context": "Identidade visual",
     "brief": "Arte institucional.",
     "file": "private/artwork/ART-197.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Identidade_Visual_ART-197_a_199.zip"
   },
   {
     "id": "ART-198",
@@ -2116,7 +2174,8 @@
     "context": "Identidade visual",
     "brief": "Arte institucional.",
     "file": "private/artwork/ART-198.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Identidade_Visual_ART-197_a_199.zip"
   },
   {
     "id": "ART-199",
@@ -2126,6 +2185,7 @@
     "context": "Identidade visual",
     "brief": "Arte institucional.",
     "file": "private/artwork/ART-199.webp",
-    "status": "Pendente"
+    "status": "Pronta",
+    "source": "VEU_Identidade_Visual_ART-197_a_199.zip"
   }
 ]
